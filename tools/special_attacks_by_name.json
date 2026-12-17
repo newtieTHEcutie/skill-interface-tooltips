@@ -1,0 +1,1666 @@
+{
+  "source": "OSRS Wiki — Special attacks",
+  "sourceUrl": "https://oldschool.runescape.wiki/w/Special",
+  "note": "Names are extracted from linked weapon-page titles. Item IDs are intentionally not guessed; map and verify them in a separate step.",
+  "recordCount": 101,
+  "records": [
+    {
+      "sourceTable": 0,
+      "weaponNames": [
+        "Dragon axe",
+        "Dragon felling axe",
+        "Infernal axe",
+        "3rd Age axe",
+        "3rd Age felling axe",
+        "Crystal axe",
+        "Crystal felling axe"
+      ],
+      "specialAttack": "Lumber Up",
+      "energyCost": "100%",
+      "description": "Temporarily increases the user's Woodcutting level by 3.",
+      "tooltip": "Increase your Woodcutting level by 3.",
+      "levels": [
+        "60",
+        "60",
+        "65",
+        "70",
+        "1",
+        "61",
+        "1",
+        "71",
+        "1",
+        "85",
+        "1",
+        "1"
+      ],
+      "quest": [
+        "None",
+        "None",
+        "None",
+        "Song of the Elves"
+      ]
+    },
+    {
+      "sourceTable": 1,
+      "weaponNames": [
+        "Dragon harpoon",
+        "Infernal harpoon",
+        "Crystal harpoon"
+      ],
+      "specialAttack": "Fishstabber",
+      "energyCost": "100%",
+      "description": "Temporarily increases the user's Fishing level by 3.",
+      "tooltip": "Increase your Fishing level by 3.",
+      "levels": [
+        "60",
+        "60",
+        "70",
+        "1",
+        "75",
+        "71",
+        "1",
+        "85",
+        "1"
+      ],
+      "quest": [
+        "None",
+        "None",
+        "Song of the Elves"
+      ]
+    },
+    {
+      "sourceTable": 2,
+      "weaponNames": [
+        "Dragon pickaxe",
+        "Infernal pickaxe",
+        "3rd Age pickaxe",
+        "Crystal pickaxe"
+      ],
+      "specialAttack": "Rock Knocker",
+      "energyCost": "100%",
+      "description": "Temporarily increases the user's Mining level by 3.",
+      "tooltip": "Increase your Mining level by 3.",
+      "levels": [
+        "60",
+        "60",
+        "65",
+        "70",
+        "1",
+        "1",
+        "1",
+        "71",
+        "1",
+        "85",
+        "1",
+        "1"
+      ],
+      "quest": [
+        "None",
+        "None",
+        "None",
+        "Song of the Elves"
+      ]
+    },
+    {
+      "sourceTable": 3,
+      "weaponNames": [
+        "Ancient godsword"
+      ],
+      "specialAttack": "Blood Sacrifice",
+      "energyCost": "50%",
+      "description": "The target has eight ticks (4.8 seconds) to move at least five tiles away from the attacker. If the target fails to do so, they will take 25 damage, and the attacker will be healed for 15% of the target's Hitpoints level, up to a cap of 25.",
+      "tooltip": "Deal an attack that inflicts 10% more damage with double accuracy and marks your target for a blood sacrifice. Targets marked for a blood sacrifice will be hit for 25 damage after a short delay, unless they move away. If they are hit, you'll also be healed for the damage dealt. (Heal is capped at 15 in PvP)",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "10%",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 4,
+      "weaponNames": [
+        "Eldritch Nightmare staff"
+      ],
+      "specialAttack": "Invocate",
+      "energyCost": "55%",
+      "description": "Restores the user's prayer points by 50% of the damage dealt. Can boost the caster's prayer points above their prayer level, up to a maximum of 120.",
+      "tooltip": "Fire a powerful spell that restores your prayer points by 50% of the damage dealt. Damage scales based upon magic level and can be increased with magic damage boosting equipment. Your prayer points can go above your level, to a maximum of 120. Costs no runes to use.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "Unique roll; max hit is scaled based on the player's Magic level, with a minimum max hit of 42 at levels 82-83. Stacks with gear bonuses; at level 99 with all damage-boosting magic gear, the maximum possible hit is 63, or 71 while on a Slayer task with an imbued Slayer helmet (i) or Black mask (i) .",
+      "levels": [
+        "75",
+        "50"
+      ]
+    },
+    {
+      "sourceTable": 5,
+      "weaponNames": [
+        "Keris partisan of the sun"
+      ],
+      "specialAttack": "Tumeken's Light",
+      "energyCost": "75%",
+      "description": "Drains 50 prayer points from the user while overhealing their hitpoints by 20%. Cures poison and venom , and fully restores all drained stats except Prayer. Fully restores run energy.",
+      "tooltip": "Sacrifice 50 prayer points to restore your hitpoints to 20% above their maximum, cure all poison, restore all drained stats (except prayer) and fully restore your run energy. This special attack can only be used within the Tombs of Amascut.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "other": "Special attack can only be used in the Tombs of Amascut .",
+      "levels": [
+        "80"
+      ],
+      "quest": "Beneath Cursed Sands"
+    },
+    {
+      "sourceTable": 6,
+      "weaponNames": [
+        "Purging staff"
+      ],
+      "specialAttack": "Scatter ashes",
+      "energyCost": "25%",
+      "description": "Requires being on the Arceuus spellbook . Uses the best demonbane spell the player can cast; if the demonic creature targeted dies from Scatter ashes, the special attack energy used is refunded, and the player's next attack can be used three ticks earlier.",
+      "tooltip": "Casts the highest available demonbane spell. If it kills a demon, it refunds its special attack energy cost, and reduces the next attack delay.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "77"
+      ],
+      "quest": "While Guthix Sleeps"
+    },
+    {
+      "sourceTable": 7,
+      "weaponNames": [
+        "Toxic blowpipe"
+      ],
+      "specialAttack": "Toxic Siphon",
+      "energyCost": "50%",
+      "description": "Heals the user for half of the damage dealt, rounded down.",
+      "tooltip": "Deal an attack with 100% increased accuracy that inflicts 50% more damage and heals you for 50% of the damage dealt.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "50%",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 8,
+      "weaponNames": [
+        "Saradomin godsword"
+      ],
+      "specialAttack": "Healing Blade",
+      "energyCost": "50%",
+      "description": "Restores the user's Hitpoints by 50% of damage dealt (minimum of 10 Hitpoints). Restores the user's Prayer by 25% of damage dealt (minimum of 5 Prayer points ). The attack has no effect if it misses completely.",
+      "tooltip": "Deal an attack that inflicts 10% more damage with double accuracy, while restoring your Hitpoints and Prayer by 50% and 25% of the damage dealt respectively.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "10%",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 9,
+      "weaponNames": [
+        "Brine sabre"
+      ],
+      "specialAttack": "Liquify",
+      "energyCost": "75%",
+      "description": "Adds 25% of the damage dealt to the user's Strength , Attack and Defence levels. The level boost caps at 3 + 10% of the stat's original level. Can only be used underwater.",
+      "tooltip": "Deal an attack with double the chance of hitting that boosts your Strength, Attack and Defence levels by 25% of the damage dealt. Can only be used underwater.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "None",
+      "levels": [
+        "40"
+      ]
+    },
+    {
+      "sourceTable": 10,
+      "weaponNames": [
+        "Dragon battleaxe"
+      ],
+      "specialAttack": "Rampage",
+      "energyCost": "100%",
+      "description": "Lowers the user's Attack , Defence , Ranged , and Magic levels by 10%. Increases the user's Strength by 10 + (levels drained / 4).",
+      "tooltip": "Drain your Attack, Defence, Ranged & Magic levels by 10%, while increasing your Strength by 10 levels, plus 25% of the drained levels.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "60"
+      ],
+      "quest": "Heroes' Quest"
+    },
+    {
+      "sourceTable": 11,
+      "weaponNames": [
+        "Excalibur"
+      ],
+      "specialAttack": "Sanctuary",
+      "energyCost": "100%",
+      "description": "Increases the user's Defence by 8 levels.",
+      "tooltip": "Temporarily increase your Defence level by 8.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "20"
+      ],
+      "quest": "Merlin's Crystal"
+    },
+    {
+      "sourceTable": 12,
+      "weaponNames": [
+        "Dinh's bulwark"
+      ],
+      "specialAttack": "Shield Bash",
+      "energyCost": "50%",
+      "description": "Attacks surrounding targets in a 11x11 area, hitting targets twice (except in PvP). Target's highest offensive stat will always be reduced by 5% when hit.",
+      "tooltip": "Hit surrounding targets within a 10x10 area with 20% increased accuracy. [ sic ]",
+      "defenceRoll": "Crush",
+      "attackRollModifier": "20% normally; -20% when in non-PvP and using defensive.",
+      "damageRollModifier": "None",
+      "levels": [
+        "75",
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 13,
+      "weaponNames": [
+        "Dragon crossbow"
+      ],
+      "specialAttack": "Annihilate",
+      "energyCost": "60%",
+      "description": "Hits up to 9 enemies in a 3x3 area of the primary target.",
+      "tooltip": "Hit your target with 20% extra damage and in multicombat zones, hit all adjacent targets by 20% less damage.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "20% (primary target); -20% (additional targets) Enchanted bolts cannot activate their effects.",
+      "levels": [
+        "64"
+      ]
+    },
+    {
+      "sourceTable": 14,
+      "weaponNames": [
+        "Dragon halberd",
+        "Crystal halberd"
+      ],
+      "specialAttack": "Sweep",
+      "energyCost": "30%",
+      "description": "Hits up to 10 NPCs in a 1x3 cone centred on the target, at once. For monsters that occupy two or more tiles , the halberd will hit twice.",
+      "tooltip": "If your target is small, adjacent targets may be hit too. Otherwise, your target may be hit a second time, with 25% decreased accuracy. Damage in all cases is increased by 10% of your max hit.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "None; separate roll for each hit, the second hit has -25% accuracy.",
+      "damageRollModifier": "10%",
+      "levels": [
+        "60",
+        "70",
+        "30",
+        "35",
+        "56"
+      ],
+      "quest": "Regicide"
+    },
+    {
+      "sourceTable": 15,
+      "weaponNames": [
+        "Dragon 2h sword"
+      ],
+      "specialAttack": "Powerstab",
+      "energyCost": "60%",
+      "description": "Hits up to 14 enemies within one square of the user.",
+      "tooltip": "Hit up to fourteen enemies surrounding you.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "60"
+      ]
+    },
+    {
+      "sourceTable": 16,
+      "weaponNames": [
+        "Rune thrownaxe"
+      ],
+      "specialAttack": "Chainhit",
+      "energyCost": "10% for each hit; up to 50%",
+      "description": "Bounces off target to hit up to five other opponents in a 3 tile radius.",
+      "tooltip": "Throw an axe which hits your target and then chains to hit further nearby targets, costing 10% additional special attack per extra target.",
+      "attackRollModifier": "None, but an accuracy roll is made after each target hit; a failure ends the sequence.",
+      "damageRollModifier": "The user's prayers are not taken into account for the damage roll.",
+      "levels": [
+        "40"
+      ]
+    },
+    {
+      "sourceTable": 17,
+      "weaponNames": [
+        "Vesta's spear (Deadman Mode)"
+      ],
+      "specialAttack": "Spear Wall",
+      "energyCost": "50%",
+      "description": "Damages up to 16 targets within 8 tiles surrounding the user. Additionally, the user becomes immune to melee attacks for 8 ticks (4.8 seconds).",
+      "tooltip": "All damage dealt by this attack is reduced by 50%, but will damage up to sixteen targets surrounding you. After using this attack, you will be immune from melee and ranged attacks for 5 seconds.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "78"
+      ]
+    },
+    {
+      "sourceTable": 18,
+      "weaponNames": [
+        "Abyssal whip"
+      ],
+      "specialAttack": "Energy Drain",
+      "energyCost": "50%",
+      "description": "Transfers 10% of the target's run energy to the user in PvP.",
+      "tooltip": "Deal an attack with 25% increased accuracy that siphons 10% of your target's run energy.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "25%",
+      "damageRollModifier": "None",
+      "levels": [
+        "70"
+      ]
+    },
+    {
+      "sourceTable": 19,
+      "weaponNames": [
+        "Accursed sceptre"
+      ],
+      "specialAttack": "Condemn",
+      "energyCost": "50%",
+      "description": "If damage is dealt, the target's Defence and Magic are reduced by up to 15%.",
+      "tooltip": "Fire a powerful spell with increased accuracy and damage, lowering your target's magic and defence levels by up to 15%.",
+      "attackRollModifier": "50%",
+      "damageRollModifier": "None",
+      "levels": [
+        "70"
+      ]
+    },
+    {
+      "sourceTable": 20,
+      "weaponNames": [
+        "Ancient mace"
+      ],
+      "specialAttack": "Favour of the War God",
+      "energyCost": "100%",
+      "description": "Drains the Prayer points of the target by 100% of the amount hit Recharges or boosts the user's prayer points by the amount drained. Hits through Protect from Melee.",
+      "tooltip": "Deal an attack which hits through Protect from Melee and siphons Prayer points equal to the damage dealt.",
+      "defenceRoll": "Crush",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "15"
+      ],
+      "quest": "Another Slice of H.A.M."
+    },
+    {
+      "sourceTable": 21,
+      "weaponNames": [
+        "Bandos godsword"
+      ],
+      "specialAttack": "Warstrike",
+      "energyCost": "50%",
+      "description": "Drains one of the target's Combat stats by the amount of damage dealt. If the stat reaches 0 before all damage is accounted for, another stat will be drained by the amount remaining. Stats are drained in the following order: Defence , Strength , Prayer , Attack , Magic , Ranged .",
+      "tooltip": "Deal an attack, with double accuracy, that inflicts 21% more damage and drains one of your target's combat stats by the damage dealt.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "21%",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 22,
+      "weaponNames": [
+        "Barrelchest anchor"
+      ],
+      "specialAttack": "Sunder",
+      "energyCost": "50%",
+      "description": "Drains the target's combat levels equivalent to 10% of the damage dealt. Drains in the following order: Defence , Attack , Ranged , then Magic .",
+      "tooltip": "Deal an attack with double accuracy and 10% higher max hit. Lowers your target's Attack, Defence, Ranged or Magic level by 10% of the damage dealt.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "10%",
+      "levels": [
+        "60",
+        "40"
+      ],
+      "quest": "The Great Brain Robbery"
+    },
+    {
+      "sourceTable": 23,
+      "weaponNames": [
+        "Bone dagger",
+        "Bone dagger (p)",
+        "Bone dagger (p+)",
+        "Bone dagger (p++)"
+      ],
+      "specialAttack": "Backstab",
+      "energyCost": "75%",
+      "description": "Lowers the Defence of the target equal to the amount of damage dealt.",
+      "tooltip": "Deal an attack with greatly increased accuracy on unsuspecting targets and that lowers your target's Defence level by the damage dealt.",
+      "attackRollModifier": "True strike; guaranteed hit if you weren't the last one to attack the target.",
+      "damageRollModifier": "None",
+      "levels": [
+        "1"
+      ],
+      "quest": "The Lost Tribe"
+    },
+    {
+      "sourceTable": 24,
+      "weaponNames": [
+        "Darklight",
+        "Arclight"
+      ],
+      "specialAttack": "Weaken",
+      "energyCost": "50%",
+      "description": "Drains the target's Attack , Strength , and Defence by 5% of their level + 1. Twice as effective on demons (reduces each stat by 10%). Special is only activated on successful hits .",
+      "tooltip": "Temporarily drain your target's Attack, Strength and Defence by 5%. Is twice as effective against demons.",
+      "defenceRoll": "Stab",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "1",
+        "75"
+      ],
+      "quest": "Shadow of the Storm"
+    },
+    {
+      "sourceTable": 25,
+      "weaponNames": [
+        "Emberlight"
+      ],
+      "specialAttack": "Weaken",
+      "energyCost": "50%",
+      "description": "Drains the target's Attack , Strength , and Defence by 5% of their level + 1. Three times as effective on demons (reduces each stat by 15%). Special is only activated on successful hits .",
+      "tooltip": "Temporarily drain your target's Attack, Strength and Defence by 5%. Is three times as effective against demons.",
+      "defenceRoll": "Stab",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "77"
+      ],
+      "quest": "While Guthix Sleeps"
+    },
+    {
+      "sourceTable": 26,
+      "weaponNames": [
+        "Dorgeshuun crossbow"
+      ],
+      "specialAttack": "Snipe",
+      "energyCost": "75%",
+      "description": "Lowers the target's Defence level equal to the amount of damage inflicted.",
+      "tooltip": "Deal an attack with greatly increased accuracy on unsuspecting targets and that lowers your target's Defence level by the damage dealt.",
+      "attackRollModifier": "True strike; guaranteed hit if you weren't the last one to attack the target.",
+      "damageRollModifier": "None",
+      "levels": [
+        "28"
+      ],
+      "quest": "Death to the Dorgeshuun"
+    },
+    {
+      "sourceTable": 27,
+      "weaponNames": [
+        "Dragon scimitar"
+      ],
+      "specialAttack": "Sever",
+      "energyCost": "55%",
+      "description": "In PvP , disables the target's active protection prayers and prevents the target from using protection prayers for 8 ticks (4.8 seconds). Only activates if the user lands a successful hit.",
+      "tooltip": "Deal a slash with increased accuracy that prevents your target from using protection prayers for 5 seconds if it successfully hits.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "25%",
+      "damageRollModifier": "None",
+      "levels": [
+        "60"
+      ],
+      "quest": "Monkey Madness I"
+    },
+    {
+      "sourceTable": 28,
+      "weaponNames": [
+        "Dragon warhammer"
+      ],
+      "specialAttack": "Smash",
+      "energyCost": "50%",
+      "description": "Lowers the target's current Defence level by 30% on a successful hit . The effect is stackable and relative to the target's current level.",
+      "tooltip": "Deal an attack that inflicts 50% more damage and lowers your target's Defence level by 30%.",
+      "defenceRoll": "Crush",
+      "attackRollModifier": "None",
+      "damageRollModifier": "50%",
+      "levels": [
+        "1",
+        "60"
+      ]
+    },
+    {
+      "sourceTable": 29,
+      "weaponNames": [
+        "Statius's warhammer"
+      ],
+      "specialAttack": "Smash",
+      "energyCost": "35%",
+      "description": "Lowers the target's current Defence level by 70% on a successful hit . The effect is stackable and relative to the target's current level.",
+      "tooltip": "Deal an attack which deals a minimum of 25% extra damage and lowers your target's Defence level by 75%.",
+      "defenceRoll": "Crush",
+      "attackRollModifier": "None",
+      "damageRollModifier": "Between -25% and 25%",
+      "levels": [
+        "1 (20 in Deadman Mode )",
+        "75 (78 in Deadman Mode )"
+      ]
+    },
+    {
+      "sourceTable": 30,
+      "weaponNames": [
+        "Elder maul"
+      ],
+      "specialAttack": "Pulverize",
+      "energyCost": "50%",
+      "description": "Lowers the target's current Defence level by 35% on a successful hit . The effect is stackable and relative to the target's current level.",
+      "tooltip": "A crushing blow with 25% bonus accuracy that will reduce your target's defence by 35%.",
+      "defenceRoll": "Crush",
+      "attackRollModifier": "25%",
+      "damageRollModifier": "None",
+      "levels": [
+        "75",
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 31,
+      "weaponNames": [
+        "Eye of Ayak"
+      ],
+      "specialAttack": "Soul Rend",
+      "energyCost": "50%",
+      "description": "Lowers the target's Magic defence bonus equal to damage dealt. Has a slower attack speed of 5 ticks.",
+      "tooltip": "Deliver a strike with doubled accuracy and 30% higher max hit, draining Magic Defence equal to the damage dealt.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "30%",
+      "levels": [
+        "83"
+      ]
+    },
+    {
+      "sourceTable": 32,
+      "weaponNames": [
+        "Morrigan's throwing axe"
+      ],
+      "specialAttack": "Hamstring",
+      "energyCost": "50%",
+      "description": "In PvP , the target's run energy will be drained six times faster than usual for one minute.",
+      "tooltip": "Deal a minimum of 50% extra damage with 150% accuracy and hamstring player targets, causing them to lose run energy 6x faster for 1 minute.",
+      "attackRollModifier": "50%",
+      "damageRollModifier": "Between -50% and 50%",
+      "levels": [
+        "78"
+      ]
+    },
+    {
+      "sourceTable": 33,
+      "weaponNames": [
+        "Seercull"
+      ],
+      "specialAttack": "Soulshot",
+      "energyCost": "100%",
+      "description": "Lowers the Magic level of the target equal to the amount of damage dealt.",
+      "tooltip": "Deal an attack that is guaranteed to hit your target and lowers your target's Magic level by the damage dealt.",
+      "attackRollModifier": "True strike; guaranteed hit.",
+      "damageRollModifier": "Ignores the user's prayers and passive equipment bonuses when rolling damage.",
+      "levels": [
+        "50"
+      ]
+    },
+    {
+      "sourceTable": 34,
+      "weaponNames": [
+        "Staff of the Dead",
+        "Toxic Staff of the Dead",
+        "Staff of Light",
+        "Staff of Balance"
+      ],
+      "specialAttack": "Power of Death",
+      "energyCost": "100%",
+      "description": "Reduce all Melee damage by 50% for the next minute. Stacks with the PvP damage-reduction effect of Protect from Melee. Unequipping the staff while the effect is still active will immediately end the effect.",
+      "tooltip": "Reduce all melee damage you receive by 50% for the next minute while the staff remains equipped. Stacks with Protect from Melee.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "75",
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 35,
+      "weaponNames": [
+        "Tonalztics of Ralos"
+      ],
+      "specialAttack": "Division",
+      "energyCost": "50%",
+      "description": "If damage is dealt, the target's Defence level is reduced by 12.5% of its Magic level. If the weapon is charged, the target's Defence level is reduced by 25% of its Magic level if both hits deal damage.",
+      "tooltip": "Fire a powerful piercing blade that reduces the target's Defence by 12.5% of their Magic Level.",
+      "attackRollModifier": "50%",
+      "damageRollModifier": "None",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 36,
+      "weaponNames": [
+        "Abyssal bludgeon"
+      ],
+      "specialAttack": "Penance",
+      "energyCost": "50%",
+      "description": "Deals 0.5% extra damage for every prayer point the attacker is missing.",
+      "tooltip": "Deal an attack that inflicts 0.5% more damage per prayer point that you have used.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "70",
+        "70"
+      ]
+    },
+    {
+      "sourceTable": 37,
+      "weaponNames": [
+        "Armadyl crossbow"
+      ],
+      "specialAttack": "Armadyl Eye",
+      "energyCost": "50%",
+      "description": "Doubles the player's enchanted bolts activation chance for that shot.",
+      "tooltip": "Deal an attack with double accuracy, also doubles the base activation chance of enchanted bolt effects.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "None",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 38,
+      "weaponNames": [
+        "Arkan blade"
+      ],
+      "specialAttack": "Flames of Ralos",
+      "energyCost": "30%",
+      "description": "Inflicts extra damage and increases accuracy; additionally inflicts a burn dealing 10 damage over 40 ticks (24 seconds).",
+      "tooltip": "Perform a devastating blow to your enemy with 50% increased accuracy and damage. If your attack successfully hits, the target will burn for 10 damage over 24 seconds.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "50%",
+      "damageRollModifier": "50%",
+      "levels": [
+        "60"
+      ],
+      "quest": "The Final Dawn"
+    },
+    {
+      "sourceTable": 39,
+      "weaponNames": [
+        "Armadyl godsword"
+      ],
+      "specialAttack": "The Judgement",
+      "energyCost": "50%",
+      "description": "Inflicts extra damage and increases accuracy.",
+      "tooltip": "Deal an attack that inflicts 37.5% more damage with double accuracy.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "37.5%",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 40,
+      "weaponNames": [
+        "Blue Moon spear"
+      ],
+      "specialAttack": "Break Shackles",
+      "energyCost": "50%",
+      "description": "Deals 1.5% extra damage and accuracy on a bound target for every tick they remain immobilized. Requires the full blue moon armour set to be equipped. After dealing damage, the binding effects are removed from the target.",
+      "tooltip": "Attack with increased accuracy and damage based on the duration of any binding spells affecting them and ending said effect. This special attack requires the full Blue Moon set to be worn.",
+      "attackRollModifier": "1.5*(target's ticks bound)%",
+      "damageRollModifier": "1.5*(target's ticks bound)% (capped at 112.5%)",
+      "levels": [
+        "70",
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 41,
+      "weaponNames": [
+        "Crimson kisten"
+      ],
+      "specialAttack": "Brutal Swing",
+      "energyCost": "50%",
+      "description": "Rolls accuracy 4 times, with higher minimum and maximum damage depending on how many rolls succeed",
+      "tooltip": "Rolls accuracy 4 times. If any hit, the attacks deals 70-110% of your maximum hit. Each additional successful hit increases both the minimum and maximum hit by 20%",
+      "defenceRoll": "Crush",
+      "attackRollModifier": "The crimson kisten has no accuracy modifier but rolls accuracy 4 times.",
+      "damageRollModifier": "The damage roll modifiers are based on how many accuracy rolls succeeded. The damage roll modifier is applied to both the attack's minimum and maximum damage. See below: If one roll succeeded, the attack deals 70-110% of the player's max hit. If two rolls succeeded, the attack deals 90-130% of the player's max hit. If three rolls succeeded, the attack deals 110-150% of the player's max hit. If all four rolls succeeded, the attack deals 130-170% of the player's max hit.",
+      "levels": [
+        "60",
+        "85"
+      ]
+    },
+    {
+      "sourceTable": 42,
+      "weaponNames": [
+        "Dawnbringer"
+      ],
+      "specialAttack": "Pulsate",
+      "energyCost": "35%",
+      "description": "Fires a powerful blast towards Verzik Vitur.",
+      "tooltip": "Fire an incredibly powerful burst of energy.",
+      "attackRollModifier": "True strike; guaranteed hit",
+      "damageRollModifier": "Inflicts 75-150 damage, independent of user's stats.",
+      "other": "This weapon only works in the Theatre of Blood .",
+      "levels": [
+        "None"
+      ],
+      "quest": "Priest in Peril"
+    },
+    {
+      "sourceTable": 43,
+      "weaponNames": [
+        "Dragon hasta",
+        "Dragon hasta(p)",
+        "Dragon hasta(p+)",
+        "Dragon hasta(p++)",
+        "Dragon hasta(kp)"
+      ],
+      "specialAttack": "Unleash",
+      "energyCost": "5-100%",
+      "description": "Boosts the next hit's accuracy and damage based on how much energy the user has available.",
+      "tooltip": "Deal an attack which has 5% increased accuracy and 2.5% increased strength per 5% of the special attack bar used.",
+      "defenceRoll": "Stab",
+      "attackRollModifier": "5% for each 5% of energy used",
+      "damageRollModifier": "2.5% for each 5% of energy used",
+      "levels": [
+        "60"
+      ]
+    },
+    {
+      "sourceTable": 44,
+      "weaponNames": [
+        "Dragon longsword"
+      ],
+      "specialAttack": "Cleave",
+      "energyCost": "25%",
+      "description": "Deals 25% more damage.",
+      "tooltip": "Deal a powerful attack that inflicts 25% more damage.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "None",
+      "damageRollModifier": "25%",
+      "levels": [
+        "60"
+      ],
+      "quest": "Lost City"
+    },
+    {
+      "sourceTable": 45,
+      "weaponNames": [
+        "Dragon mace"
+      ],
+      "specialAttack": "Shatter",
+      "energyCost": "25%",
+      "description": "Increases damage and accuracy for one hit.",
+      "tooltip": "Increase damage by 50% and accuracy by 25% for one hit.",
+      "defenceRoll": "Crush",
+      "attackRollModifier": "25%",
+      "damageRollModifier": "50%",
+      "levels": [
+        "60"
+      ],
+      "quest": "Heroes' Quest"
+    },
+    {
+      "sourceTable": 46,
+      "weaponNames": [
+        "Dragon shortsword"
+      ],
+      "specialAttack": "Wild Stab",
+      "energyCost": "40%",
+      "description": "If the target is using Protect from Melee , the special attack will ignore the prayer for one attack.",
+      "tooltip": "Deal an attack which hits through Protect from Melee with 25% increased accuracy and damage.",
+      "defenceRoll": "Stab",
+      "attackRollModifier": "25%",
+      "damageRollModifier": "25%",
+      "levels": [
+        "60"
+      ]
+    },
+    {
+      "sourceTable": 47,
+      "weaponNames": [
+        "Dragon thrownaxe"
+      ],
+      "specialAttack": "Momentum Throw",
+      "energyCost": "25%",
+      "description": "Guarantees the user will attack on the next game tick.",
+      "tooltip": "Deal a fast attack with 25% improved accuracy.",
+      "attackRollModifier": "25%",
+      "damageRollModifier": "None",
+      "levels": [
+        "61"
+      ]
+    },
+    {
+      "sourceTable": 48,
+      "weaponNames": [
+        "Dual macuahuitl"
+      ],
+      "specialAttack": "Blood Infusion",
+      "energyCost": "25%",
+      "description": "Raises the player's minimum and maximum hit by 25% for that one attack, whilst taking damage equal to 25% of their current Hitpoints rounded down. Requires the full blood moon armour set to be equipped. The Bloodrager set effect is guaranteed to trigger if the attack hits.",
+      "tooltip": "Sacrifice 25% of your current hp to deal an attack with 25% increased accuracy and damage, with a guaranteed set effect activation on hit. This special attack requires the full Bloodrager set to be worn.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "25%",
+      "levels": [
+        "70",
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 49,
+      "weaponNames": [
+        "Eclipse atlatl"
+      ],
+      "specialAttack": "Eclipse",
+      "energyCost": "50%",
+      "description": "Consumes all remaining burn damage to increase the maximum hit of one attack by that number and the minimum hit by half of that number, capped at 50. Requires the full eclipse moon armour set to be equipped. Must be performed within melee distance of the target.",
+      "tooltip": "Attack with 50% increased accuracy, consuming all remaining burn damage affecting the target and raising the max hit by that amount. This special attack requires the full Eclipse set to be worn.",
+      "defenceRoll": "Magic defence",
+      "attackRollModifier": "50%",
+      "damageRollModifier": "None",
+      "levels": [
+        "50",
+        "50",
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 50,
+      "weaponNames": [
+        "Granite hammer"
+      ],
+      "specialAttack": "Hammer Blow",
+      "energyCost": "60%",
+      "description": "Adds 5 damage to the attack, even if the player was supposed to deal zero damage.",
+      "tooltip": "Deal an attack with 50% more accuracy and a guaranteed +5 damage.",
+      "attackRollModifier": "50%",
+      "damageRollModifier": "Roll (up to max roll -5) + 5",
+      "levels": [
+        "50",
+        "50"
+      ]
+    },
+    {
+      "sourceTable": 51,
+      "weaponNames": [
+        "Keris partisan of corruption"
+      ],
+      "specialAttack": "Wrath of Amascut",
+      "energyCost": "75%",
+      "description": "Next attack's speed is halved; if hit, the target will take 25% increased damage for the next 6 seconds. This special attack can only be used within the Tombs of Amascut .",
+      "tooltip": "Perform an attack with 100% increased accuracy and 25% increased damage, but with halved attack speed. If hit, the opponent will take 25% increased damage for the next 6 seconds. This special attack can only be used within the Tombs of Amascut.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "25% + 25% on all rolls for next 6 seconds.",
+      "other": "Special attack can only be used in the Tombs of Amascut .",
+      "levels": [
+        "80"
+      ],
+      "quest": "Beneath Cursed Sands"
+    },
+    {
+      "sourceTable": 52,
+      "weaponNames": [
+        "Light ballista",
+        "Heavy ballista"
+      ],
+      "specialAttack": "Concentrated Shot",
+      "energyCost": "65%",
+      "description": "Increases accuracy and damage by 25% each for one shot.",
+      "tooltip": "Deal an attack with 25% increased accuracy and damage, but takes an additional 2.4 seconds to fire. [ sic ]",
+      "attackRollModifier": "25%",
+      "damageRollModifier": "25%",
+      "levels": [
+        "67",
+        "75"
+      ],
+      "quest": [
+        "None",
+        "Monkey Madness II"
+      ]
+    },
+    {
+      "sourceTable": 53,
+      "weaponNames": [
+        "Magic longbow",
+        "Magic comp bow"
+      ],
+      "specialAttack": "Powershot",
+      "energyCost": "35%",
+      "description": "Launches a shot that is guaranteed to hit your target.",
+      "tooltip": "Deal an attack that is guaranteed to hit your target.",
+      "attackRollModifier": "True strike; guaranteed hit",
+      "damageRollModifier": "The effects of the Void set and prayers are ignored when rolling.",
+      "levels": [
+        "50"
+      ]
+    },
+    {
+      "sourceTable": 54,
+      "weaponNames": [
+        "Morrigan's javelin"
+      ],
+      "specialAttack": "Phantom Strike",
+      "energyCost": "50%",
+      "description": "Applies damage to the target over time. Every 3 ticks (1.8 seconds), the target will take an additional 10 hitpoints of damage. Lasts until the 75% of the damage dealt by the special attack has been delivered. Has no effect on NPCs .",
+      "tooltip": "This does nothing vs non-player targets. As well as dealing a regular attack with 150% accuracy, your target will suffer 75% damage again over time.",
+      "attackRollModifier": "50%",
+      "damageRollModifier": "None",
+      "levels": [
+        "78"
+      ]
+    },
+    {
+      "sourceTable": 55,
+      "weaponNames": [
+        "Noxious halberd"
+      ],
+      "specialAttack": "Virulence",
+      "energyCost": "50%",
+      "description": "Instantly metabolize any poison you are suffering from to buff your next attack by that amount of damage.",
+      "tooltip": "Instantly metabolize any poison you are suffering from to buff your next attack by that amount of damage.",
+      "defenceRoll": "Selected combat style",
+      "attackRollModifier": "None",
+      "damageRollModifier": "Minimum hit equal to the damage the cured poison or venom would have dealt.",
+      "levels": [
+        "80"
+      ]
+    },
+    {
+      "sourceTable": 56,
+      "weaponNames": [
+        "Osmumten's fang"
+      ],
+      "specialAttack": "Eviscerate",
+      "energyCost": "25%",
+      "description": "Rolls using the fang's true max hit when determining damage.",
+      "tooltip": "Perform an attack with your true maximum hit and a 50% accuracy bonus.",
+      "defenceRoll": "Stab",
+      "attackRollModifier": "50%",
+      "damageRollModifier": "None; cancels the normal damage cap modifier of -15%.",
+      "levels": [
+        "82"
+      ]
+    },
+    {
+      "sourceTable": 57,
+      "weaponNames": [
+        "Rune claws"
+      ],
+      "specialAttack": "Impale",
+      "energyCost": "25%",
+      "description": "Attack with 10% more Attack and Strength , but with a slower speed.",
+      "tooltip": "Deal an attack with 10% increased Attack and Strength, but with a slower speed.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "40"
+      ]
+    },
+    {
+      "sourceTable": 58,
+      "weaponNames": [
+        "Saradomin's blessed sword"
+      ],
+      "specialAttack": "Saradomin's Blessed Lightning",
+      "energyCost": "65%",
+      "description": "Launches a Magic -based attack which rolls against the target's magic defence bonus using the user's slash attack bonus",
+      "defenceRoll": "Magic defence",
+      "attackRollModifier": "None",
+      "damageRollModifier": "25%",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 59,
+      "weaponNames": [
+        "Soulflame horn"
+      ],
+      "specialAttack": "Entice",
+      "energyCost": "25%",
+      "description": "The next melee attack performed by the user and their allies within ten ticks (6 seconds) of Entice being used will be a successful hit . Costs an additional 25% energy per ally affected, up to four.",
+      "tooltip": "Buffs yours and your allies next melee accuracy roll. Costs additional energy per ally affected.",
+      "attackRollModifier": "True strike; guaranteed hit",
+      "levels": [
+        "80"
+      ]
+    },
+    {
+      "sourceTable": 60,
+      "weaponNames": [
+        "Sunspear"
+      ],
+      "specialAttack": "Seeking Lunge",
+      "energyCost": "50%",
+      "description": "Always deals 70% of its maximum hit as damage on a successful hit. If the target's health is below that amount, additionally roll with exactly 70% of its maximum accuracy.",
+      "tooltip": "Always deals 70% of your maximum damage on a successful hit. If a monster has less health than this attack would deal, the attack always rolls exactly 70% of its maximum accuracy roll.",
+      "attackRollModifier": "70% only if target's health is below 70% of max hit",
+      "damageRollModifier": "70%",
+      "quest": "The Blood Moon Rises"
+    },
+    {
+      "sourceTable": 61,
+      "weaponNames": [
+        "Vesta's longsword",
+        "Vesta's blighted longsword"
+      ],
+      "specialAttack": "Feint",
+      "energyCost": "25%",
+      "description": "Hits with increased damage while only rolling against 25% of the target's defence.",
+      "tooltip": "Deal an attack which treats your target's defence as if it was reduced by 75%. It will deal a minimum of 20% extra damage.",
+      "defenceRoll": "Stab",
+      "attackRollModifier": "None",
+      "damageRollModifier": "Between -80% to 20%",
+      "levels": [
+        "75",
+        "78"
+      ]
+    },
+    {
+      "sourceTable": 62,
+      "weaponNames": [
+        "Voidwaker"
+      ],
+      "specialAttack": "Disrupt",
+      "energyCost": "50%",
+      "description": "Deals guaranteed magic damage between 50-150% of the wielder's maximum melee hit.",
+      "tooltip": "Summon a powerful bolt of lightning that deals guaranteed magic damage based on your max hit.",
+      "attackRollModifier": "True strike; guaranteed hit",
+      "damageRollModifier": "Between -50% and 50%",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 63,
+      "weaponNames": [
+        "Volatile Nightmare staff"
+      ],
+      "specialAttack": "Immolate",
+      "energyCost": "55%",
+      "description": "Hits the target with 50% increased accuracy, for up to 49-97 damage, scaling based on the caster's Magic level, equipment, and target.",
+      "tooltip": "Fire a powerful spell with 50% improved accuracy. Damage scales based upon magic level and can be increased with magic damage boosting equipment. Costs no runes to use.",
+      "attackRollModifier": "50%",
+      "damageRollModifier": "Unique roll",
+      "levels": [
+        "82",
+        "50"
+      ]
+    },
+    {
+      "sourceTable": 64,
+      "weaponNames": [
+        "Zaryte crossbow"
+      ],
+      "specialAttack": "Evoke",
+      "energyCost": "75%",
+      "description": "The special effect of enchanted bolts are guaranteed to occur for that shot. Only activates if user lands a successful hit.",
+      "tooltip": "Perform an attack with double accuracy, with a guaranteed enchanted bolt activation rate on successful hit.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "None",
+      "levels": [
+        "80"
+      ]
+    },
+    {
+      "sourceTable": 65,
+      "weaponNames": [
+        "Zorya's tome"
+      ],
+      "specialAttack": "Zorya's flow",
+      "energyCost": "50%",
+      "description": "Hits the target with 150% increased accuracy and 60% increased damage. If the user lands a successful hit, the next three attacks from the tome within the next 30 seconds (preserved between weapon switches) gain the same increased accuracy and damage in addition to attacking every 2 ticks (1.2 seconds) instead of every 3 ticks (1.8 seconds).",
+      "tooltip": "Fires off a magical attack that has 150% increased accuracy and 60% increased damage. If this attack hits the target, the next 3 attacks with the tome have 150% increased accuracy, 60% increased damage and attack faster.",
+      "attackRollModifier": "150%",
+      "damageRollModifier": "60%",
+      "levels": [
+        "85"
+      ]
+    },
+    {
+      "sourceTable": 66,
+      "weaponNames": [
+        "Abyssal dagger",
+        "Abyssal dagger (p)",
+        "Abyssal dagger (p+)",
+        "Abyssal dagger (p++)"
+      ],
+      "specialAttack": "Abyssal Puncture",
+      "energyCost": "25%",
+      "description": "Hits the target twice, either hitting or missing both attacks.",
+      "tooltip": "Deal an attack that hits twice with 25% increased accuracy, but inflicts 15% less damage per hit. The second hit is guaranteed if the first deals damage.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "25% for both rolls If the first roll is true or false, so is the second",
+      "damageRollModifier": "-15%",
+      "levels": [
+        "70"
+      ]
+    },
+    {
+      "sourceTable": 67,
+      "weaponNames": [
+        "Burning claws"
+      ],
+      "specialAttack": "Burning barrage",
+      "energyCost": "35%",
+      "description": "Attacks 3 times in quick succession, with a chance to burn the enemy on each hit.",
+      "tooltip": "Attacks 3 times in quick succession, with a chance to burn the enemy on each hit.",
+      "defenceRoll": "Selected combat style",
+      "attackRollModifier": "None until an attack successfully hits. Once an attack successfully hits, all attack rolls are true (guaranteed hit)",
+      "damageRollModifier": "The damage roll modifiers are based on which hit is the first successful one.",
+      "levels": [
+        "60"
+      ]
+    },
+    {
+      "sourceTable": 68,
+      "weaponNames": [
+        "Dark bow"
+      ],
+      "specialAttack": "Descent of Darkness (Descent of Dragons if using dragon arrows )",
+      "energyCost": "55%",
+      "description": "Launches a double attack.",
+      "tooltip": "Descent of Darkness: Deal a double attack that inflicts up to 30% more damage (minimum damage of 5 per hit). Descent of Dragons: Deal a double attack with dragon arrows that inflicts up to 50% more damage (minimum damage of 8 per hit).",
+      "attackRollModifier": "None",
+      "damageRollModifier": "30%; rolls between 5 and 48. 50%; rolls between 8 and 48 (if using dragon arrows).",
+      "levels": [
+        "60"
+      ]
+    },
+    {
+      "sourceTable": 69,
+      "weaponNames": [
+        "Dragon claws"
+      ],
+      "specialAttack": "Slice and Dice",
+      "energyCost": "50%",
+      "description": "Hits 4 times in rapid succession, with multiple damage roll modifiers",
+      "tooltip": "Hits 4 times in quick succession, with great accuracy.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "The dragon claws have no accuracy modifier but roll accuracy up to 4 times. Once one accuracy roll succeeds, no further accuracy rolls are made.",
+      "damageRollModifier": "The damage roll modifiers are based on how many accuracy rolls needed to be made before the accuracy check succeeded. The damage roll modifier is applied to both the attack's minimum and maximum damage. See below: If the first roll succeeded, the attack gains a 100% damage roll modifier (-1 flat damage) and the damage is distributed across all four hitsplats. If the second roll succeeded, the attack gains a 75% damage roll modifier and the damage is distributed across the first three hitsplats. If the third roll succeeded, the attack gains a 50% damage roll modifier and the damage is distributed across the first two hitsplats. If the fourth roll succeeded, the attack gains a 25% damage roll modifier and the damage is concentrated on the first hitsplat. If four accuracy rolls were made and none of them succeeded, the attack deals either 0 damage or 2 damage distributed randomly to two hitsplats.",
+      "levels": [
+        "60"
+      ]
+    },
+    {
+      "sourceTable": 70,
+      "weaponNames": [
+        "Dragon dagger",
+        "Dragon dagger(p)",
+        "Dragon dagger(p+)",
+        "Dragon dagger(p++)"
+      ],
+      "specialAttack": "Puncture",
+      "energyCost": "25%",
+      "description": "Performs two quick slashes.",
+      "tooltip": "Deal two quick slashes with 15% increased accuracy and 15% increased damage.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "15%",
+      "damageRollModifier": "15%",
+      "levels": [
+        "60"
+      ],
+      "quest": "Lost City"
+    },
+    {
+      "sourceTable": 71,
+      "weaponNames": [
+        "Dragon knife",
+        "Dragon knife(p)",
+        "Dragon knife(p+)",
+        "Dragon knife(p++)"
+      ],
+      "specialAttack": "Duality",
+      "energyCost": "25%",
+      "description": "Throws two dragon knives at once. Each knife has its own accuracy and damage roll.",
+      "tooltip": "Throws two knives at your opponent.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "60"
+      ]
+    },
+    {
+      "sourceTable": 72,
+      "weaponNames": [
+        "Granite maul",
+        "Granite maul (ornate handle)"
+      ],
+      "specialAttack": "Quick Smash",
+      "energyCost": [
+        "60%",
+        "50%"
+      ],
+      "description": "Instantly performs a second attack.",
+      "tooltip": "Deal an extra attack instantly.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "50",
+        "50"
+      ]
+    },
+    {
+      "sourceTable": 73,
+      "weaponNames": [
+        "Rosewood blowpipe"
+      ],
+      "specialAttack": "Rapid Burst",
+      "energyCost": "25%",
+      "description": "Fires two darts at once. Each dart has its own accuracy and damage rolls.",
+      "tooltip": "Fire two darts in rapid succession with 20% reduced accuracy and 10% increased damage. [ sic ]",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "65"
+      ]
+    },
+    {
+      "sourceTable": 74,
+      "weaponNames": [
+        "Magic shortbow",
+        "Magic shortbow (i)"
+      ],
+      "specialAttack": "Snapshot",
+      "energyCost": [
+        "55%",
+        "50%"
+      ],
+      "description": "Fires two arrows very rapidly.",
+      "tooltip": "Fire two arrows within quick succession, but with reduced accuracy.",
+      "attackRollModifier": "43%; Tooltip falsely says it reduces accuracy.",
+      "damageRollModifier": "Ignores void set and prayer effects.",
+      "levels": [
+        "50"
+      ]
+    },
+    {
+      "sourceTable": 75,
+      "weaponNames": [
+        "Saradomin sword"
+      ],
+      "specialAttack": "Saradomin's Lightning",
+      "energyCost": "100%",
+      "description": "Inflicts 1-16 extra Magic damage upon user's target.",
+      "tooltip": "Call upon Saradomin's power to perform an attack that inflicts 10% more melee damage and 1-16 extra magic damage.",
+      "defenceRoll": "Magic defence",
+      "attackRollModifier": "Rolled using slash attack, not magic",
+      "damageRollModifier": "10% (melee hit only)",
+      "levels": [
+        "70"
+      ]
+    },
+    {
+      "sourceTable": 76,
+      "weaponNames": [
+        "Vesta's spear (bh)"
+      ],
+      "specialAttack": "Spear Wall",
+      "energyCost": "50%",
+      "description": "Performs a regular attack. After 2 ticks (1.2 seconds), a second hit will hit the target. Additionally, the user becomes immune to melee and ranged attacks for 8 ticks (4.8 seconds), and a successful attack reduces the player's attack delay by 1 tick (from 3.0 seconds to 2.4 seconds) for their next attack.",
+      "tooltip": "Will hit twice with second hit deals a damage between 50% - 75% of the first hit damage. After using this attack, you will be immune from melee and ranged attacks for 5 seconds and the next attack delay is reduced by 0.6 seconds.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None (first hit) Between -50% and -25% of the first hit (second hit)",
+      "levels": [
+        "78"
+      ]
+    },
+    {
+      "sourceTable": 77,
+      "weaponNames": [
+        "Webweaver bow"
+      ],
+      "specialAttack": "Swarm",
+      "energyCost": "50%",
+      "description": "Hit four times in rapid succession. Can also inflict poison that starts at four damage.",
+      "tooltip": "Fire 4 times in quick succession, dealing reduced damage and inflicting poison.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "-60% or more per hit, but total damage could be up to 20% overall",
+      "levels": [
+        "70"
+      ]
+    },
+    {
+      "sourceTable": 78,
+      "weaponNames": [
+        "Abyssal tentacle"
+      ],
+      "specialAttack": "Binding Tentacle",
+      "energyCost": "50%",
+      "description": "Binds a target for 4.8 seconds. Has a ~50% chance of inflicting poison that starts at four damage, regardless of whether or not it was a successful hit .",
+      "tooltip": "Bind your target for 5 seconds and increase the chance of them being poisoned.",
+      "attackRollModifier": "25%",
+      "damageRollModifier": "None",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 79,
+      "weaponNames": [
+        "Dragon spear",
+        "Dragon spear(p)",
+        "Dragon spear(p+)",
+        "Dragon spear(p++)",
+        "Dragon spear(kp)",
+        "Zamorakian hasta",
+        "Zamorakian spear"
+      ],
+      "specialAttack": "Shove",
+      "energyCost": "25%",
+      "description": "Pushes the target back and stuns them for 3 seconds.",
+      "tooltip": "Push your target back and stun them for 3 seconds. This attack deals no damage.",
+      "attackRollModifier": "Guaranteed false; the stun always applies, but never deals damage.",
+      "damageRollModifier": "None",
+      "levels": [
+        "60",
+        "70"
+      ]
+    },
+    {
+      "sourceTable": 80,
+      "weaponNames": [
+        "Rod of Ivandis",
+        "Ivandis flail",
+        "Blisterwood flail",
+        "Hallowed flail"
+      ],
+      "specialAttack": "Retainer",
+      "energyCost": "10%",
+      "description": "Traps a vampyre juvenile or juvinate that has 50% or less health, preventing retaliation.",
+      "tooltip": "Traps a vampyre juvenile or juvinate provided they have 50% or less hitpoints remaining.",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "1",
+        "40",
+        "50",
+        "50"
+      ],
+      "quest": [
+        "In Aid of the Myreque",
+        "A Taste of Hope",
+        "Sins of the Father",
+        "The Blood Moon Rises"
+      ]
+    },
+    {
+      "sourceTable": 81,
+      "weaponNames": [
+        "Scorching bow"
+      ],
+      "specialAttack": "Scorching shackles",
+      "energyCost": "25%",
+      "description": "Binds demonic creatures for 12 seconds (20 ticks), dealing 1 burn damage in the process. It deals an additional 1 burn damage every 4 ticks (2.4 seconds), for a total of 5 burn damage. Cannot be used against non-demonic monsters.",
+      "tooltip": "A scorching shot with 30% bonus accuracy that will bind and burn enemy demons for 12 seconds.)",
+      "attackRollModifier": "None",
+      "damageRollModifier": "None",
+      "levels": [
+        "77"
+      ],
+      "quest": "While Guthix Sleeps"
+    },
+    {
+      "sourceTable": 82,
+      "weaponNames": [
+        "Ursine chainmace"
+      ],
+      "specialAttack": "Bear Down",
+      "energyCost": "50%",
+      "description": "If damage is dealt in PvP, target is unable to run for 3.6 seconds (6 ticks), Target will also have their Agility level reduced by 20.",
+      "tooltip": "Perform an attack with double accuracy, dealing additional damage over time, draining your target's agility level and preventing them from running.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "None, but target is dealt an additional 20 damage over 6 seconds.",
+      "levels": [
+        "70"
+      ]
+    },
+    {
+      "sourceTable": 83,
+      "weaponNames": [
+        "Zamorak godsword"
+      ],
+      "specialAttack": "Ice Cleave",
+      "energyCost": "50%",
+      "description": "If the special attack hits successfully, it freezes the target for 20 seconds.",
+      "tooltip": "Deal an attack that inflicts 10% more damage with double accuracy and freezes your target for 20 seconds if it successfully hits.",
+      "defenceRoll": "Slash",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "10%",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 84,
+      "weaponNames": [
+        "Ancient wyvern shield"
+      ],
+      "specialAttack": "None",
+      "energyCost": "None; usable once every two minutes",
+      "description": "When activated, the shield lets out a Wyvern-like attack and the shield's stats are lowered accordingly. Has a chance of freezing the target.",
+      "defenceRoll": "Magic Defence",
+      "attackRollModifier": "None; rolls based on the user's Defence level",
+      "damageRollModifier": "Rolls from 0-15",
+      "levels": [
+        "70",
+        "75"
+      ],
+      "quest": "Dragon Slayer I (started)"
+    },
+    {
+      "sourceTable": 85,
+      "weaponNames": [
+        "Dragonfire shield"
+      ],
+      "specialAttack": "None",
+      "energyCost": "None; usable once every two minutes",
+      "description": "Unleashes a blast of dragonfire at a target, using one charge. Can hit up to 13 spaces away.",
+      "defenceRoll": "Magic Defence",
+      "attackRollModifier": "None; rolls based on the user's Defence level",
+      "damageRollModifier": "Rolls from 0-25",
+      "levels": [
+        "75"
+      ],
+      "quest": "Dragon Slayer I (started)"
+    },
+    {
+      "sourceTable": 86,
+      "weaponNames": [
+        "Dragonfire ward"
+      ],
+      "specialAttack": "None",
+      "energyCost": "None; usable once every two minutes",
+      "description": "Unleashes a blast of dragonfire at a target, using one charge. Can hit up to 13 spaces away.",
+      "defenceRoll": "Magic Defence",
+      "attackRollModifier": "None; rolls based on the user's Defence level",
+      "damageRollModifier": "Rolls from 0-25",
+      "levels": [
+        "70",
+        "75"
+      ],
+      "quest": "Dragon Slayer I (started)"
+    },
+    {
+      "sourceTable": 87,
+      "weaponNames": [
+        "Rondache"
+      ],
+      "specialAttack": "Shield Slam",
+      "energyCost": "None, consumes charges instead",
+      "tooltip": "Consume all stored charges to quickly attack your target. This attack has +6 accuracy and +1 damage per stack consumed.",
+      "defenceRoll": "Crush",
+      "attackRollModifier": "+6 per charge",
+      "damageRollModifier": "Deals 11-24 damage, depending on the number of charges consumed",
+      "levels": [
+        "80"
+      ]
+    },
+    {
+      "sourceTable": 88,
+      "weaponNames": [
+        "Soulreaper axe"
+      ],
+      "specialAttack": "Behead",
+      "energyCost": "None, consumes Soul Stacks instead",
+      "description": "Consumes the player's Soul Stacks in exchange for a stronger hit. Each Soul Stack increases the player's accuracy by 12% and minimum damage by 6%.",
+      "tooltip": "Consume all Soul Stacks, attacking with increased damage and accuracy per stack.",
+      "attackRollModifier": "12%-60%",
+      "damageRollModifier": "Minimum hit equal to 6%-30%",
+      "levels": [
+        "80",
+        "80"
+      ]
+    },
+    {
+      "sourceTable": 89,
+      "weaponNames": [
+        "Echo axe"
+      ],
+      "specialAttack": "Lumber Up",
+      "energyCost": "100%",
+      "description": "Temporarily increases the user's Woodcutting level by 3. Only obtainable in the Trailblazer , Trailblazer Reloaded , Raging Echoes League , and Grid Master ."
+    },
+    {
+      "sourceTable": 90,
+      "weaponNames": [
+        "Trailblazer harpoon (Trailblazer League 2020)",
+        "Trailblazer harpoon",
+        "Echo harpoon"
+      ],
+      "specialAttack": "Fishstabber",
+      "energyCost": "100%",
+      "description": "Temporarily increases the user's Fishing level by 3. Only obtainable in the Trailblazer , Trailblazer Reloaded , Raging Echoes League , and Grid Master ."
+    },
+    {
+      "sourceTable": 91,
+      "weaponNames": [
+        "Trailblazer pickaxe (Trailblazer League 2020)",
+        "Trailblazer pickaxe",
+        "Echo pickaxe"
+      ],
+      "specialAttack": "Rock Knocker",
+      "energyCost": "100%",
+      "description": "Temporarily increases the user's Mining level by 3. Only obtainable in the Trailblazer , Trailblazer Reloaded , Raging Echoes League , and Grid Master ."
+    },
+    {
+      "sourceTable": 92,
+      "weaponNames": [
+        "Crystal dagger (perfected)"
+      ],
+      "specialAttack": "Crystalline Severance",
+      "energyCost": "25%",
+      "description": "Hits twice and disables the Echo Corrupted Hunllef 's protection prayers. Only obtainable in the Raging Echoes League and Demonic Pacts League .",
+      "tooltip": "Launch a powerful attack the pierces the Crystalline Hunllef's prayers and disables them briefly."
+    },
+    {
+      "sourceTable": 93,
+      "weaponNames": [
+        "The dogsword"
+      ],
+      "specialAttack": "Echo slash",
+      "energyCost": "50%",
+      "description": "Applies the effects of every godsword special attack at once. Only obtainable in the Raging Echoes League and Grid Master .",
+      "tooltip": "Launch an attack that applies each of the other godswords' effects.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "37.5%",
+      "levels": [
+        "75"
+      ]
+    },
+    {
+      "sourceTable": 94,
+      "weaponNames": [
+        "The dogsword (Deadman Mode)"
+      ],
+      "specialAttack": "Power of the Gods",
+      "energyCost": "60%",
+      "description": "Applies the effects of every godsword special attack at once. In PvP scenarios, the blood sacrifice effect is reduced to 15 magic damage and healing up to 10 hitpoints. Only obtainable in Deadman: Annihilation .",
+      "tooltip": "Launch an attack that applies each of the other godswords' effects. The ancient godsword blood sacrifice effects are reduced against players to 15 damage, 10 heal.",
+      "attackRollModifier": "100%",
+      "damageRollModifier": "37.5%",
+      "levels": [
+        "60"
+      ]
+    },
+    {
+      "sourceTable": 95,
+      "weaponNames": [
+        "Fang of the hound"
+      ],
+      "specialAttack": "Ferocity",
+      "energyCost": "50%",
+      "description": "Performs an instant-hit with a guaranteed chance to cast Flames of Cerberus (a fire spell with a base max hit of 10) if the attack hits. Only obtainable in the Demonic Pacts League .",
+      "tooltip": "Unleash an instant attack on your target."
+    },
+    {
+      "sourceTable": 96,
+      "weaponNames": [
+        "Infernal tecpatl"
+      ],
+      "specialAttack": "Brand",
+      "energyCost": "50%",
+      "description": "Hits 4 times in rapid succession with 25% increased accuracy and 25% increased damage. Only obtainable in the Demonic Pacts League .",
+      "tooltip": "Unleash 4 melee hits in quick succession with 25% increased max hit and accuracy."
+    },
+    {
+      "sourceTable": 97,
+      "weaponNames": [
+        "Lithic sceptre"
+      ],
+      "specialAttack": "Explosive Shatter",
+      "energyCost": "None, consumes 5 Shatter Stacks instead",
+      "description": "Deals 150% of the player's max hit as magic damage and up to 65% as typeless damage to 12 enemies within 3 tiles. Only obtainable in the Demonic Pacts League .",
+      "tooltip": "Consume 5 shatter stacks to instantly deal 150% of your max hit as magic damage and up to 75% as typeless damage to 12 enemies within 3 tiles"
+    },
+    {
+      "sourceTable": 98,
+      "weaponNames": [
+        "Sunlight spear"
+      ],
+      "specialAttack": "Sol Slam",
+      "energyCost": "None, consumes 7 Sunlight Stacks instead",
+      "description": "Hits all targets within three tiles of the player with typeless damage, and deals more damage based on the player's prayer bonus . Only obtainable in the Raging Echoes League and Grid Master .",
+      "tooltip": "Immediately deal an AoE attack around you in a 7x7 radius, increases damage based on your prayer bonus.",
+      "attackRollModifier": "True strike; guaranteed hit",
+      "damageRollModifier": "3% (additive) per 1 prayer bonus"
+    },
+    {
+      "sourceTable": 99,
+      "weaponNames": [
+        "Thunder khopesh"
+      ],
+      "specialAttack": "Lingering Lightning",
+      "energyCost": "50%",
+      "description": "Deals two quick hits in succession, each with a 50% increased maximum hit. If either of these hits are successful, an additional lightning bolt is summoned that deals damage up to 225% of the player's maximum hit. Only obtainable in the Raging Echoes League and Grid Master .",
+      "tooltip": "Attack the target twice, if either attack hits spawn additional lightning wherever the NPC was standing, dealing damage to targets around it."
+    },
+    {
+      "sourceTable": 100,
+      "weaponNames": [
+        "Thunder khopesh (Deadman Mode)"
+      ],
+      "specialAttack": "Lightning Strike",
+      "energyCost": "60%",
+      "description": "PvM: Deals two quick hits in succession. If either of these hits are successful, an additional lightning bolt is summoned that deals damage up to 100% of the player's maximum hit. PvP: Increases damage by 30% and summons 4 lightning bolts on the tile the target was standing on; each bolt deals between 30% and 45% of the original damage dealt. The first bolt will commence 7 ticks after the special attack is used, subsequent bolts will occur every 2 ticks beyond the first. Only obtainable in Deadman: Annihilation .",
+      "tooltip": "Against monsters, attacks twice. If either attack is successful an additional lightning bolt is summoned rolling up to 100% of the original attacks max hit. Against players, increases damage by 30% and summons a barrage of lightning. Each lightning bolt hits between 30% and 45% of your original damage.",
+      "levels": [
+        "60"
+      ]
+    }
+  ]
+}

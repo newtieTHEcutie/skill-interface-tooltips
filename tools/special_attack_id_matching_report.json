@@ -1,0 +1,932 @@
+{
+  "source": "OSRS Wiki — Special attacks and infobox_item data",
+  "matchingPolicy": "Exact normalized item-name matches only; no fuzzy assignments.",
+  "verifiedManualMappings": {
+    "Dragon dagger": [
+      1215
+    ],
+    "Burning claws": [
+      29577
+    ]
+  },
+  "matchedNames": [
+    {
+      "name": "Dragon axe",
+      "itemIds": [
+        6739
+      ]
+    },
+    {
+      "name": "Dragon felling axe",
+      "itemIds": [
+        28217
+      ]
+    },
+    {
+      "name": "Infernal axe",
+      "itemIds": [
+        13241
+      ]
+    },
+    {
+      "name": "3rd Age axe",
+      "itemIds": [
+        20011
+      ]
+    },
+    {
+      "name": "3rd Age felling axe",
+      "itemIds": [
+        28226
+      ]
+    },
+    {
+      "name": "Crystal axe",
+      "itemIds": [
+        23673,
+        23862
+      ]
+    },
+    {
+      "name": "Crystal felling axe",
+      "itemIds": [
+        28220
+      ]
+    },
+    {
+      "name": "Dragon harpoon",
+      "itemIds": [
+        21028
+      ]
+    },
+    {
+      "name": "Infernal harpoon",
+      "itemIds": [
+        21031
+      ]
+    },
+    {
+      "name": "Crystal harpoon",
+      "itemIds": [
+        23762,
+        23864
+      ]
+    },
+    {
+      "name": "Dragon pickaxe",
+      "itemIds": [
+        11920,
+        12797
+      ]
+    },
+    {
+      "name": "Infernal pickaxe",
+      "itemIds": [
+        13243
+      ]
+    },
+    {
+      "name": "3rd Age pickaxe",
+      "itemIds": [
+        20014
+      ]
+    },
+    {
+      "name": "Crystal pickaxe",
+      "itemIds": [
+        23680,
+        23863
+      ]
+    },
+    {
+      "name": "Ancient godsword",
+      "itemIds": [
+        26233,
+        27184
+      ]
+    },
+    {
+      "name": "Eldritch Nightmare staff",
+      "itemIds": [
+        24425
+      ]
+    },
+    {
+      "name": "Keris partisan of the sun",
+      "itemIds": [
+        27291
+      ]
+    },
+    {
+      "name": "Purging staff",
+      "itemIds": [
+        29594,
+        33184
+      ]
+    },
+    {
+      "name": "Toxic blowpipe",
+      "itemIds": [
+        12926
+      ]
+    },
+    {
+      "name": "Saradomin godsword",
+      "itemIds": [
+        11806
+      ]
+    },
+    {
+      "name": "Brine sabre",
+      "itemIds": [
+        11037
+      ]
+    },
+    {
+      "name": "Dragon battleaxe",
+      "itemIds": [
+        1377
+      ]
+    },
+    {
+      "name": "Excalibur",
+      "itemIds": [
+        35
+      ]
+    },
+    {
+      "name": "Dinh's bulwark",
+      "itemIds": [
+        21015
+      ]
+    },
+    {
+      "name": "Dragon crossbow",
+      "itemIds": [
+        21902,
+        33460
+      ]
+    },
+    {
+      "name": "Dragon halberd",
+      "itemIds": [
+        3204
+      ]
+    },
+    {
+      "name": "Crystal halberd",
+      "itemIds": [
+        23987,
+        24125
+      ]
+    },
+    {
+      "name": "Dragon 2h sword",
+      "itemIds": [
+        7158
+      ]
+    },
+    {
+      "name": "Rune thrownaxe",
+      "itemIds": [
+        805
+      ]
+    },
+    {
+      "name": "Abyssal whip",
+      "itemIds": [
+        4151,
+        4178,
+        20405
+      ]
+    },
+    {
+      "name": "Accursed sceptre",
+      "itemIds": [
+        27665
+      ]
+    },
+    {
+      "name": "Ancient mace",
+      "itemIds": [
+        11061
+      ]
+    },
+    {
+      "name": "Bandos godsword",
+      "itemIds": [
+        11804,
+        20782,
+        21060
+      ]
+    },
+    {
+      "name": "Barrelchest anchor",
+      "itemIds": [
+        10887,
+        10888
+      ]
+    },
+    {
+      "name": "Bone dagger",
+      "itemIds": [
+        8872
+      ]
+    },
+    {
+      "name": "Bone dagger (p)",
+      "itemIds": [
+        8874
+      ]
+    },
+    {
+      "name": "Bone dagger (p+)",
+      "itemIds": [
+        8876
+      ]
+    },
+    {
+      "name": "Bone dagger (p++)",
+      "itemIds": [
+        8878
+      ]
+    },
+    {
+      "name": "Darklight",
+      "itemIds": [
+        6746
+      ]
+    },
+    {
+      "name": "Arclight",
+      "itemIds": [
+        19675
+      ]
+    },
+    {
+      "name": "Emberlight",
+      "itemIds": [
+        29589
+      ]
+    },
+    {
+      "name": "Dorgeshuun crossbow",
+      "itemIds": [
+        8880
+      ]
+    },
+    {
+      "name": "Dragon scimitar",
+      "itemIds": [
+        4587,
+        20406
+      ]
+    },
+    {
+      "name": "Dragon warhammer",
+      "itemIds": [
+        13576
+      ]
+    },
+    {
+      "name": "Statius's warhammer",
+      "itemIds": [
+        22622,
+        23620
+      ]
+    },
+    {
+      "name": "Elder maul",
+      "itemIds": [
+        21003,
+        21205
+      ]
+    },
+    {
+      "name": "Eye of Ayak",
+      "itemIds": [
+        31113
+      ]
+    },
+    {
+      "name": "Morrigan's throwing axe",
+      "itemIds": [
+        22634
+      ]
+    },
+    {
+      "name": "Seercull",
+      "itemIds": [
+        6724
+      ]
+    },
+    {
+      "name": "Staff of the Dead",
+      "itemIds": [
+        11791,
+        23613
+      ]
+    },
+    {
+      "name": "Toxic Staff of the Dead",
+      "itemIds": [
+        12904
+      ]
+    },
+    {
+      "name": "Staff of Light",
+      "itemIds": [
+        22296
+      ]
+    },
+    {
+      "name": "Staff of Balance",
+      "itemIds": [
+        24144
+      ]
+    },
+    {
+      "name": "Tonalztics of Ralos",
+      "itemIds": [
+        28922
+      ]
+    },
+    {
+      "name": "Abyssal bludgeon",
+      "itemIds": [
+        13263
+      ]
+    },
+    {
+      "name": "Armadyl crossbow",
+      "itemIds": [
+        11785,
+        23611
+      ]
+    },
+    {
+      "name": "Arkan blade",
+      "itemIds": [
+        30955
+      ]
+    },
+    {
+      "name": "Armadyl godsword",
+      "itemIds": [
+        11802,
+        20593,
+        22665
+      ]
+    },
+    {
+      "name": "Blue Moon spear",
+      "itemIds": [
+        28988,
+        29849
+      ]
+    },
+    {
+      "name": "Crimson kisten",
+      "itemIds": [
+        33631
+      ]
+    },
+    {
+      "name": "Dawnbringer",
+      "itemIds": [
+        22516
+      ]
+    },
+    {
+      "name": "Dragon hasta",
+      "itemIds": [
+        22731
+      ]
+    },
+    {
+      "name": "Dragon hasta(p)",
+      "itemIds": [
+        22734
+      ]
+    },
+    {
+      "name": "Dragon hasta(p+)",
+      "itemIds": [
+        22737
+      ]
+    },
+    {
+      "name": "Dragon hasta(p++)",
+      "itemIds": [
+        22740
+      ]
+    },
+    {
+      "name": "Dragon hasta(kp)",
+      "itemIds": [
+        22743
+      ]
+    },
+    {
+      "name": "Dragon longsword",
+      "itemIds": [
+        1305
+      ]
+    },
+    {
+      "name": "Dragon mace",
+      "itemIds": [
+        1434
+      ]
+    },
+    {
+      "name": "Dragon shortsword",
+      "itemIds": [
+        21009,
+        21206
+      ]
+    },
+    {
+      "name": "Dragon thrownaxe",
+      "itemIds": [
+        20849
+      ]
+    },
+    {
+      "name": "Dual macuahuitl",
+      "itemIds": [
+        28997,
+        29850
+      ]
+    },
+    {
+      "name": "Eclipse atlatl",
+      "itemIds": [
+        29000,
+        29851
+      ]
+    },
+    {
+      "name": "Granite hammer",
+      "itemIds": [
+        21742
+      ]
+    },
+    {
+      "name": "Keris partisan of corruption",
+      "itemIds": [
+        27287
+      ]
+    },
+    {
+      "name": "Light ballista",
+      "itemIds": [
+        19478,
+        27188
+      ]
+    },
+    {
+      "name": "Heavy ballista",
+      "itemIds": [
+        19481,
+        23630
+      ]
+    },
+    {
+      "name": "Magic longbow",
+      "itemIds": [
+        859
+      ]
+    },
+    {
+      "name": "Magic comp bow",
+      "itemIds": [
+        10284
+      ]
+    },
+    {
+      "name": "Morrigan's javelin",
+      "itemIds": [
+        22636,
+        23619
+      ]
+    },
+    {
+      "name": "Noxious halberd",
+      "itemIds": [
+        29796,
+        33178
+      ]
+    },
+    {
+      "name": "Osmumten's fang",
+      "itemIds": [
+        26219,
+        33174
+      ]
+    },
+    {
+      "name": "Rune claws",
+      "itemIds": [
+        3101
+      ]
+    },
+    {
+      "name": "Saradomin's blessed sword",
+      "itemIds": [
+        12809
+      ]
+    },
+    {
+      "name": "Soulflame horn",
+      "itemIds": [
+        30759
+      ]
+    },
+    {
+      "name": "Sunspear",
+      "itemIds": [
+        33722
+      ]
+    },
+    {
+      "name": "Vesta's longsword",
+      "itemIds": [
+        22613,
+        23615
+      ]
+    },
+    {
+      "name": "Vesta's blighted longsword",
+      "itemIds": [
+        24617
+      ]
+    },
+    {
+      "name": "Voidwaker",
+      "itemIds": [
+        27690,
+        27869
+      ]
+    },
+    {
+      "name": "Volatile Nightmare staff",
+      "itemIds": [
+        24424,
+        25517
+      ]
+    },
+    {
+      "name": "Zaryte crossbow",
+      "itemIds": [
+        26374,
+        27186
+      ]
+    },
+    {
+      "name": "Zorya's tome",
+      "itemIds": [
+        34725
+      ]
+    },
+    {
+      "name": "Abyssal dagger",
+      "itemIds": [
+        13265
+      ]
+    },
+    {
+      "name": "Abyssal dagger (p)",
+      "itemIds": [
+        13267
+      ]
+    },
+    {
+      "name": "Abyssal dagger (p+)",
+      "itemIds": [
+        13269
+      ]
+    },
+    {
+      "name": "Abyssal dagger (p++)",
+      "itemIds": [
+        13271
+      ]
+    },
+    {
+      "name": "Burning claws",
+      "itemIds": [
+        29577
+      ]
+    },
+    {
+      "name": "Dark bow",
+      "itemIds": [
+        11235,
+        12765,
+        12766,
+        12767,
+        12768,
+        20408
+      ]
+    },
+    {
+      "name": "Dragon claws",
+      "itemIds": [
+        13652,
+        20784
+      ]
+    },
+    {
+      "name": "Dragon dagger",
+      "itemIds": [
+        1215
+      ]
+    },
+    {
+      "name": "Dragon dagger(p)",
+      "itemIds": [
+        1231
+      ]
+    },
+    {
+      "name": "Dragon dagger(p+)",
+      "itemIds": [
+        5680
+      ]
+    },
+    {
+      "name": "Dragon dagger(p++)",
+      "itemIds": [
+        5698
+      ]
+    },
+    {
+      "name": "Dragon knife",
+      "itemIds": [
+        22804,
+        22812,
+        22814,
+        27157
+      ]
+    },
+    {
+      "name": "Dragon knife(p)",
+      "itemIds": [
+        22806
+      ]
+    },
+    {
+      "name": "Dragon knife(p+)",
+      "itemIds": [
+        22808
+      ]
+    },
+    {
+      "name": "Dragon knife(p++)",
+      "itemIds": [
+        22810
+      ]
+    },
+    {
+      "name": "Granite maul",
+      "itemIds": [
+        4153,
+        12848,
+        20557,
+        24225,
+        24227
+      ]
+    },
+    {
+      "name": "Rosewood blowpipe",
+      "itemIds": [
+        31583
+      ]
+    },
+    {
+      "name": "Magic shortbow",
+      "itemIds": [
+        861
+      ]
+    },
+    {
+      "name": "Magic shortbow (i)",
+      "itemIds": [
+        12788
+      ]
+    },
+    {
+      "name": "Saradomin sword",
+      "itemIds": [
+        11838
+      ]
+    },
+    {
+      "name": "Vesta's spear (bh)",
+      "itemIds": [
+        27900
+      ]
+    },
+    {
+      "name": "Webweaver bow",
+      "itemIds": [
+        27655
+      ]
+    },
+    {
+      "name": "Abyssal tentacle",
+      "itemIds": [
+        12006,
+        34619
+      ]
+    },
+    {
+      "name": "Dragon spear",
+      "itemIds": [
+        1249
+      ]
+    },
+    {
+      "name": "Dragon spear(p)",
+      "itemIds": [
+        1263
+      ]
+    },
+    {
+      "name": "Dragon spear(p+)",
+      "itemIds": [
+        5716
+      ]
+    },
+    {
+      "name": "Dragon spear(p++)",
+      "itemIds": [
+        5730
+      ]
+    },
+    {
+      "name": "Dragon spear(kp)",
+      "itemIds": [
+        3176
+      ]
+    },
+    {
+      "name": "Zamorakian hasta",
+      "itemIds": [
+        11889
+      ]
+    },
+    {
+      "name": "Zamorakian spear",
+      "itemIds": [
+        11824
+      ]
+    },
+    {
+      "name": "Ivandis flail",
+      "itemIds": [
+        22398
+      ]
+    },
+    {
+      "name": "Blisterwood flail",
+      "itemIds": [
+        24699
+      ]
+    },
+    {
+      "name": "Hallowed flail",
+      "itemIds": [
+        33718
+      ]
+    },
+    {
+      "name": "Scorching bow",
+      "itemIds": [
+        29591
+      ]
+    },
+    {
+      "name": "Ursine chainmace",
+      "itemIds": [
+        27660
+      ]
+    },
+    {
+      "name": "Zamorak godsword",
+      "itemIds": [
+        11808
+      ]
+    },
+    {
+      "name": "Ancient wyvern shield",
+      "itemIds": [
+        21633,
+        21634
+      ]
+    },
+    {
+      "name": "Dragonfire shield",
+      "itemIds": [
+        11283,
+        11284,
+        33186
+      ]
+    },
+    {
+      "name": "Dragonfire ward",
+      "itemIds": [
+        22002,
+        22003
+      ]
+    },
+    {
+      "name": "Rondache",
+      "itemIds": [
+        34719
+      ]
+    },
+    {
+      "name": "Soulreaper axe",
+      "itemIds": [
+        28338
+      ]
+    },
+    {
+      "name": "Echo axe",
+      "itemIds": [
+        25110
+      ]
+    },
+    {
+      "name": "Echo harpoon",
+      "itemIds": [
+        25114
+      ]
+    },
+    {
+      "name": "Echo pickaxe",
+      "itemIds": [
+        25112
+      ]
+    },
+    {
+      "name": "Crystal dagger (perfected)",
+      "itemIds": [
+        30340
+      ]
+    },
+    {
+      "name": "The dogsword",
+      "itemIds": [
+        30367,
+        33038
+      ]
+    },
+    {
+      "name": "Fang of the hound",
+      "itemIds": [
+        33249
+      ]
+    },
+    {
+      "name": "Infernal tecpatl",
+      "itemIds": [
+        33243
+      ]
+    },
+    {
+      "name": "Lithic sceptre",
+      "itemIds": [
+        33255
+      ]
+    },
+    {
+      "name": "Sunlight spear",
+      "itemIds": [
+        30369
+      ]
+    },
+    {
+      "name": "Thunder khopesh",
+      "itemIds": [
+        30388,
+        33041
+      ]
+    }
+  ],
+  "unmatchedNames": [
+    "Vesta's spear (Deadman Mode)",
+    "Granite maul (ornate handle)",
+    "Rod of Ivandis",
+    "Trailblazer harpoon (Trailblazer League 2020)",
+    "Trailblazer harpoon",
+    "Trailblazer pickaxe (Trailblazer League 2020)",
+    "Trailblazer pickaxe",
+    "The dogsword (Deadman Mode)",
+    "Thunder khopesh (Deadman Mode)"
+  ],
+  "ambiguousNames": [],
+  "errors": []
+}

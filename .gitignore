@@ -1,0 +1,17 @@
+
+.gradle/
+build/
+out/
+.idea/
+.project
+.settings/
+.classpath
+nbactions.xml
+nb-configuration.xml
+nbproject/
+*.class
+*.tmp
+*.log
+.DS_Store
+AGENTS.md
+CLAUDE.md
