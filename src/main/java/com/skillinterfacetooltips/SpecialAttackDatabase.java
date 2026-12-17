@@ -6,8 +6,6 @@ import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 
-import lombok.extern.slf4j.Slf4j;
-
 import javax.inject.Inject;
 import javax.inject.Singleton;
 import java.io.InputStream;
@@ -17,20 +15,21 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
-@Slf4j
 @Singleton
 public class SpecialAttackDatabase
 {
     private static final String RESOURCE_PATH =
             "/com/skillinterfacetooltips/special_attacks_by_item_id.json";
 
+    private final Gson gson;
+
     private final Map<Integer, SpecialAttackInfo> attacks;
 
     @Inject
-    public SpecialAttackDatabase()
+    public SpecialAttackDatabase(Gson gson)
     {
+        this.gson = gson;
         attacks = Collections.unmodifiableMap(loadDatabase());
-        log.info("SPECIAL ATTACK DATABASE | Loaded {} item records", attacks.size());
     }
 
     public SpecialAttackInfo get(int itemId)
@@ -47,20 +46,17 @@ public class SpecialAttackDatabase
         {
             if (stream == null)
             {
-                log.error("SPECIAL ATTACK DATABASE | Resource not found: {}",
-                        RESOURCE_PATH);
                 return result;
             }
 
             InputStreamReader reader =
                     new InputStreamReader(stream, StandardCharsets.UTF_8);
 
-            JsonObject root = new Gson().fromJson(reader, JsonObject.class);
+            JsonObject root = gson.fromJson(reader, JsonObject.class);
 
             if (root == null || !root.has("items")
                     || !root.get("items").isJsonObject())
             {
-                log.error("SPECIAL ATTACK DATABASE | Invalid JSON structure");
                 return result;
             }
 
@@ -107,14 +103,13 @@ public class SpecialAttackDatabase
                 }
                 catch (Exception e)
                 {
-                    log.warn("SPECIAL ATTACK DATABASE | Could not load item {}",
-                            entry.getKey(), e);
+                    // Skip malformed individual entries.
                 }
             }
         }
         catch (Exception e)
         {
-            log.error("SPECIAL ATTACK DATABASE | Failed to load JSON", e);
+            // Return any entries successfully loaded.
         }
 
         return result;

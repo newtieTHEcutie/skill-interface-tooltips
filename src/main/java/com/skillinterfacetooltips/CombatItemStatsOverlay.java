@@ -115,10 +115,37 @@ public class CombatItemStatsOverlay extends Overlay
                 addSection(lines, "DEFENCE BONUSES", defence, headingFont);
             }
 
-            if (stats.getStr() != 0)
+            List<TooltipLine> other = new ArrayList<>();
+
+            addBonus(other, "Strength", stats.getStr(), bodyFont);
+            addBonus(other, "Prayer", stats.getPrayer(), bodyFont);
+
+            if (stats.getAspeed() > 0)
             {
-                List<TooltipLine> other = new ArrayList<>();
-                addBonus(other, "Strength", stats.getStr(), bodyFont);
+                other.add(new TooltipLine(
+                        "Attack Speed",
+                        stats.getAspeed() + " ticks",
+                        TEXT,
+                        bodyFont,
+                        false,
+                        false
+                ));
+            }
+
+            if (stats.isTwoHanded())
+            {
+                other.add(new TooltipLine(
+                        "Two-handed",
+                        "Yes",
+                        TEXT,
+                        bodyFont,
+                        false,
+                        false
+                ));
+            }
+
+            if (!other.isEmpty())
+            {
                 addSection(lines, "OTHER BONUSES", other, headingFont);
             }
         }

@@ -3,7 +3,6 @@ package com.skillinterfacetooltips;
 
 import net.runelite.api.Point;
 import net.runelite.api.Client;
-import net.runelite.api.ItemComposition;
 import net.runelite.api.widgets.Widget;
 import net.runelite.api.events.ClientTick;
 
@@ -11,17 +10,12 @@ import net.runelite.client.eventbus.Subscribe;
 import net.runelite.client.game.ItemManager;
 import net.runelite.client.game.ItemStats;
 import net.runelite.client.game.ItemEquipmentStats;
-import net.runelite.api.Node;
-import net.runelite.api.IntegerNode;
 
 import javax.inject.Inject;
 import javax.inject.Singleton;
 
-import lombok.extern.slf4j.Slf4j;
-
 import java.awt.Rectangle;
 
-@Slf4j
 @Singleton
 public class CombatItemHoverDetector
 {
@@ -126,7 +120,7 @@ public class CombatItemHoverDetector
                 lastItemId = itemId;
                 lastWidgetId = widgetId;
 
-                processNewItem(widget, itemId);
+                processNewItem(itemId);
             }
         }
 
@@ -135,45 +129,13 @@ public class CombatItemHoverDetector
         inspectChildren(widget.getNestedChildren(), mouse);
     }
 
-    private void processNewItem(Widget widget, int itemId)
+    private void processNewItem(int itemId)
     {
         currentItemId = -1;
         currentStats = null;
 
         // Look up special attack information using the hovered skill-guide item ID.
         currentSpecialAttack = specialAttackDatabase.get(itemId);
-
-        if (currentSpecialAttack != null)
-        {
-            log.info(
-                    "SPECIAL ATTACK | Item: {} | Name: {} | Cost: {}",
-                    itemId,
-                    currentSpecialAttack.getSpecialAttack(),
-                    currentSpecialAttack.getEnergyCost()
-            );
-        }
-        else
-        {
-            log.info("SPECIAL ATTACK | No database entry for item: {}", itemId);
-        }
-
-        // SPECIAL ATTACK INVESTIGATION:
-        // Retrieve and log the item definition only once per hover.
-        ItemComposition item =
-                itemManager.getItemComposition(itemId);
-
-        if (item != null)
-        {
-            log.info(
-                    "ITEM LOOKUP | Hovered ID={} | Definition ID={} | Name={}",
-                    itemId,
-                    item.getId(),
-                    item.getName()
-            );
-
-            // Log the actual parameter map contents.
-            logItemParams(item);
-        }
 
         // Retrieve combat stats only once per hover.
         ItemStats stats = itemManager.getItemStats(itemId);
@@ -186,49 +148,7 @@ public class CombatItemHoverDetector
             {
                 currentItemId = itemId;
                 currentStats = equipment;
-
-                log.info(
-                        "COMBAT STATS | Item: {} | Stab: {} | Slash: {} | Crush: {} | Magic: {} | Ranged: {} | Strength: {}",
-                        itemId,
-                        equipment.getAstab(),
-                        equipment.getAslash(),
-                        equipment.getAcrush(),
-                        equipment.getAmagic(),
-                        equipment.getArange(),
-                        equipment.getStr()
-                );
             }
-        }
-        else
-        {
-            log.info(
-                    "No equipment stats available for item: {}",
-                    itemId
-            );
-        }
-
-        // Log widget hierarchy once per newly hovered item.
-        Widget parent = widget.getParent();
-
-        Widget grandParent = parent != null
-                ? parent.getParent()
-                : null;
-
-        log.info(
-                "HOVERED WIDGET | ID={} | Index={} | Type={} | ItemID={} | Bounds={} | ParentID={} | Hidden={} | ItemQuantity={}",
-                widget.getId(),
-                widget.getIndex(),
-                widget.getType(),
-                widget.getItemId(),
-                widget.getBounds(),
-                widget.getParentId(),
-                widget.isHidden(),
-                widget.getItemQuantity()
-        );
-
-        if (grandParent != null)
-        {
-            inspectContainer(grandParent);
         }
     }
 
@@ -254,90 +174,4 @@ public class CombatItemHoverDetector
             inspectWidget(child, mouse);
         }
     }
-
-    private void inspectContainer(Widget container)
-    {
-        if (container == null)
-        {
-            return;
-        }
-
-        log.info(
-                "CONTAINER: ID={} | Type={} | Bounds={} | Hidden={}",
-                container.getId(),
-                container.getType(),
-                container.getBounds(),
-                container.isHidden()
-        );
-
-        log.info("----- STATIC CHILDREN -----");
-        logWidgetChildren(container.getStaticChildren());
-
-        log.info("----- DYNAMIC CHILDREN -----");
-        logWidgetChildren(container.getDynamicChildren());
-
-        log.info("----- NESTED CHILDREN -----");
-        logWidgetChildren(container.getNestedChildren());
-    }
-
-    private void logWidgetChildren(Widget[] children)
-    {
-        if (children == null)
-        {
-            return;
-        }
-
-        for (Widget child : children)
-        {
-            if (child == null)
-            {
-                continue;
-            }
-
-            log.info(
-                    "CHILD: ID={} | Index={} | Type={} | ItemID={} | Bounds={} | Text={} | Hidden={}",
-                    child.getId(),
-                    child.getIndex(),
-                    child.getType(),
-                    child.getItemId(),
-                    child.getBounds(),
-                    child.getText(),
-                    child.isHidden()
-            );
-        }
-    }
-
-    private void logItemParams(ItemComposition item)
-    {
-        if (item.getParams() == null)
-        {
-            log.info("ITEM PARAMS | No parameters found");
-            return;
-        }
-
-        for (Node node : item.getParams())
-        {
-            if (node instanceof IntegerNode)
-            {
-                IntegerNode intNode = (IntegerNode) node;
-
-                log.info(
-                        "ITEM PARAM | Item={} | Key={} | Value={}",
-                        item.getId(),
-                        node.getHash(),
-                        intNode.getValue()
-                );
-            }
-            else
-            {
-                log.info(
-                        "ITEM PARAM | Item={} | Key={} | NodeType={}",
-                        item.getId(),
-                        node.getHash(),
-                        node.getClass().getName()
-                );
-            }
-        }
-    }
-
 }
