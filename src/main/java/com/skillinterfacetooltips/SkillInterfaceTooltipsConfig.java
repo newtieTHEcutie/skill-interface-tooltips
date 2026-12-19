@@ -40,4 +40,23 @@ public interface SkillInterfaceTooltipsConfig extends Config
     {
         return true;
     }
+
+    enum AttackSpeedDisplayMode
+    {
+        TICKS,
+        SECONDS,
+        BOTH
+    }
+
+    @ConfigItem(
+            keyName = "attackSpeedDisplayMode",
+            name = "Attack Speed Display",
+            description = "Choose whether attack speed is displayed in ticks, seconds, or both",
+            position = 4
+    )
+    default AttackSpeedDisplayMode attackSpeedDisplayMode()
+    {
+        return AttackSpeedDisplayMode.BOTH;
+    }
+
 }

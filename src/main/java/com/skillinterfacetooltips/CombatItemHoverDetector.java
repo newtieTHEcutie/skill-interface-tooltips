@@ -192,9 +192,6 @@ public class CombatItemHoverDetector
         // Retrieve combat stats only once per hover.
         ItemStats stats = itemManager.getItemStats(itemId);
 
-        System.out.println("ITEM ID: " + itemId);
-        System.out.println("WEIGHT: " + (stats == null ? "NULL" : stats.getWeight()));
-
         if (stats != null && stats.isEquipable())
         {
             ItemEquipmentStats equipment = stats.getEquipment();

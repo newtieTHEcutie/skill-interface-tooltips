@@ -161,9 +161,31 @@ public class CombatItemStatsOverlay extends Overlay
 
             if (stats.getAspeed() > 0)
             {
+                int ticks = stats.getAspeed();
+                double seconds = ticks * 0.6;
+
+                String attackSpeed;
+
+                switch (config.attackSpeedDisplayMode())
+                {
+                    case TICKS:
+                        attackSpeed = ticks + " ticks";
+                        break;
+
+                    case SECONDS:
+                        attackSpeed = String.format(java.util.Locale.ROOT, "%.1f sec", seconds);
+                        break;
+
+                    case BOTH:
+                    default:
+                        attackSpeed = ticks + " ticks (" +
+                                String.format(java.util.Locale.ROOT, "%.1f sec", seconds) + ")";
+                        break;
+                }
+
                 other.add(new TooltipLine(
                         "Attack Speed",
-                        stats.getAspeed() + " ticks",
+                        attackSpeed,
                         TEXT,
                         bodyFont,
                         false,
