@@ -47,14 +47,17 @@ public class CombatItemStatsOverlay extends Overlay
 
     private final Client client;
     private final CombatItemHoverDetector detector;
+    private final SkillInterfaceTooltipsConfig config;
 
     @Inject
     public CombatItemStatsOverlay(
             Client client,
-            CombatItemHoverDetector detector)
+            CombatItemHoverDetector detector,
+            SkillInterfaceTooltipsConfig config)
     {
         this.client = client;
         this.detector = detector;
+        this.config = config;
 
         setPosition(OverlayPosition.DYNAMIC);
         setLayer(OverlayLayer.ABOVE_WIDGETS);
@@ -64,10 +67,19 @@ public class CombatItemStatsOverlay extends Overlay
     @Override
     public Dimension render(Graphics2D graphics)
     {
-        ItemEquipmentStats stats = detector.getCurrentStats();
+        if (!config.enableTooltips())
+        {
+            return null;
+        }
+
+        ItemEquipmentStats stats = config.showCombatStats()
+                ? detector.getCurrentStats()
+                : null;
 
         SpecialAttackDatabase.SpecialAttackInfo specialAttack =
-                detector.getCurrentSpecialAttack();
+                config.showSpecialAttackInfo()
+                        ? detector.getCurrentSpecialAttack()
+                        : null;
 
         if (stats == null && specialAttack == null)
         {

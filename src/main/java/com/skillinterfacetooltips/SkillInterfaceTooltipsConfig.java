@@ -1,9 +1,43 @@
+
 package com.skillinterfacetooltips;
 
 import net.runelite.client.config.Config;
 import net.runelite.client.config.ConfigGroup;
+import net.runelite.client.config.ConfigItem;
 
 @ConfigGroup("skillinterfacetooltips")
 public interface SkillInterfaceTooltipsConfig extends Config
 {
+    @ConfigItem(
+            keyName = "enableTooltips",
+            name = "Enable Tooltips",
+            description = "Enable or disable all plugin tooltips",
+            position = 0
+    )
+    default boolean enableTooltips()
+    {
+        return true;
+    }
+
+    @ConfigItem(
+            keyName = "showCombatStats",
+            name = "Show Combat Stats",
+            description = "Display combat bonuses when hovering over items",
+            position = 1
+    )
+    default boolean showCombatStats()
+    {
+        return true;
+    }
+
+    @ConfigItem(
+            keyName = "showSpecialAttackInfo",
+            name = "Show Special Attack Information",
+            description = "Display special attack information when available",
+            position = 2
+    )
+    default boolean showSpecialAttackInfo()
+    {
+        return true;
+    }
 }
