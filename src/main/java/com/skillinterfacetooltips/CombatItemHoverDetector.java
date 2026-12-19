@@ -7,9 +7,11 @@ import net.runelite.api.widgets.Widget;
 import net.runelite.api.events.ClientTick;
 
 import net.runelite.client.eventbus.Subscribe;
+
 import net.runelite.client.game.ItemManager;
 import net.runelite.client.game.ItemStats;
 import net.runelite.client.game.ItemEquipmentStats;
+import net.runelite.api.gameval.InterfaceID;
 
 import javax.inject.Inject;
 import javax.inject.Singleton;
@@ -40,6 +42,13 @@ public class CombatItemHoverDetector
 
     private boolean foundSkillItemThisTick = false;
 
+    private boolean hoveringCollectionLogItem = false;
+
+    public boolean isHoveringCollectionLogItem()
+    {
+        return hoveringCollectionLogItem;
+    }
+
     public int getCurrentItemId()
     {
         return currentItemId;
@@ -58,7 +67,9 @@ public class CombatItemHoverDetector
     @Subscribe
     public void onClientTick(ClientTick event)
     {
+
         foundSkillItemThisTick = false;
+        hoveringCollectionLogItem = false;
 
         Point mouse = client.getMouseCanvasPosition();
 
@@ -79,6 +90,47 @@ public class CombatItemHoverDetector
         for (Widget root : roots)
         {
             inspectWidget(root, mouse);
+        }
+
+        Widget collectionItems =
+                client.getWidget(InterfaceID.Collection.ITEMS_CONTENTS);
+
+        if (collectionItems != null)
+        {
+            Widget[] children = collectionItems.getDynamicChildren();
+
+            if (children != null)
+            {
+                for (Widget child : children)
+                {
+                    if (child == null || child.isHidden())
+                    {
+                        continue;
+                    }
+
+                    Rectangle bounds = child.getBounds();
+
+                    if (child.getItemId() > 0 &&
+                            bounds != null &&
+                            bounds.contains(mouse.getX(), mouse.getY()))
+                    {
+                        foundSkillItemThisTick = true;
+                        hoveringCollectionLogItem = true;
+
+                        int itemId = child.getItemId();
+
+                        if (itemId != lastItemId)
+                        {
+                            lastItemId = itemId;
+                            lastWidgetId = child.getId();
+
+                            processNewItem(itemId);
+                        }
+
+                        break;
+                    }
+                }
+            }
         }
 
         // Clear the overlay if no skill-guide item is hovered.

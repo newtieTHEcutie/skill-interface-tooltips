@@ -294,8 +294,17 @@ public class CombatItemStatsOverlay extends Overlay
                     + contentHeight
                     + PADDING;
 
-            int x = mouse.getX() + 16;
+            int x;
             int y = mouse.getY() + 16;
+
+            if (detector.isHoveringCollectionLogItem())
+            {
+                x = mouse.getX() - PANEL_WIDTH - 16;
+            }
+            else
+            {
+                x = mouse.getX() + 16;
+            }
 
             if (client.getCanvas() != null)
             {
