@@ -18,6 +18,8 @@ import javax.inject.Singleton;
 import net.runelite.api.Client;
 import net.runelite.api.Point;
 import net.runelite.client.game.ItemEquipmentStats;
+import net.runelite.client.game.ItemManager;
+import net.runelite.client.game.ItemStats;
 import net.runelite.client.ui.overlay.Overlay;
 import net.runelite.client.ui.overlay.OverlayLayer;
 import net.runelite.client.ui.overlay.OverlayPosition;
@@ -48,16 +50,22 @@ public class CombatItemStatsOverlay extends Overlay
     private final Client client;
     private final CombatItemHoverDetector detector;
     private final SkillInterfaceTooltipsConfig config;
+    private final ItemManager itemManager;
+
+    @Inject
+    private NegativeItemWeightDatabase negativeItemWeightDatabase;
 
     @Inject
     public CombatItemStatsOverlay(
             Client client,
             CombatItemHoverDetector detector,
-            SkillInterfaceTooltipsConfig config)
+            SkillInterfaceTooltipsConfig config,
+            ItemManager itemManager)
     {
         this.client = client;
         this.detector = detector;
         this.config = config;
+        this.itemManager = itemManager;
 
         setPosition(OverlayPosition.DYNAMIC);
         setLayer(OverlayLayer.ABOVE_WIDGETS);
@@ -131,6 +139,25 @@ public class CombatItemStatsOverlay extends Overlay
 
             addBonus(other, "Strength", stats.getStr(), bodyFont);
             addBonus(other, "Prayer", stats.getPrayer(), bodyFont);
+            int itemId = detector.getCurrentItemId();
+
+            if (itemId > 0)
+            {
+                Double weight = negativeItemWeightDatabase.getWeight(itemId);
+
+                if (weight != null && weight < 0)
+                {
+                    other.add(new TooltipLine(
+                            "Weight",
+                            weight + " kg",
+                            POSITIVE,
+                            bodyFont,
+                            false,
+                            false
+                    ));
+                }
+            }
+
 
             if (stats.getAspeed() > 0)
             {

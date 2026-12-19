@@ -10,6 +10,7 @@ import net.runelite.client.plugins.Plugin;
 import net.runelite.client.plugins.PluginDescriptor;
 import net.runelite.client.eventbus.EventBus;
 import net.runelite.client.ui.overlay.OverlayManager;
+import net.runelite.client.callback.ClientThread;
 
 @Slf4j
 @PluginDescriptor(
@@ -26,6 +27,12 @@ public class SkillInterfaceTooltipsPlugin extends Plugin
 	private CombatItemHoverDetector hoverDetector;
 
 	@Inject
+	private ClientThread clientThread;
+
+	@Inject
+	private NegativeItemWeightDatabase negativeItemWeightDatabase;
+
+	@Inject
 	private EventBus eventBus;
 
 	@Inject
@@ -39,6 +46,7 @@ public class SkillInterfaceTooltipsPlugin extends Plugin
 	{
 		eventBus.register(hoverDetector);
 		overlayManager.add(statsOverlay);
+		clientThread.invokeLater(() -> negativeItemWeightDatabase.initialize());
 		log.info("Skill Interface Tooltips started!");
 	}
 
