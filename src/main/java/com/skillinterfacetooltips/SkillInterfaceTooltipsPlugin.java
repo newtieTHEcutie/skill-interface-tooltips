@@ -15,8 +15,8 @@ import net.runelite.client.callback.ClientThread;
 @Slf4j
 @PluginDescriptor(
 		name = "Skill Interface Tooltips",
-		description = "Displays item combat stats and special attack information when hovering over skill guide items",
-		tags = {"skills", "items", "combat", "stats", "special attack"}
+		description = "Displays customizable tooltips with detailed combat stats, equipment bonuses, attack speed, and special attack information for items in skill guides and the Collection Log.",
+		tags = {"skills", "items", "combat", "stats", "special attack", "collection log"}
 )
 public class SkillInterfaceTooltipsPlugin extends Plugin
 {
