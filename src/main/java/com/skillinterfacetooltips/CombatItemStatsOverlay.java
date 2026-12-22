@@ -106,10 +106,12 @@ public class CombatItemStatsOverlay extends Overlay
         Font bodyFont = new Font("SansSerif", Font.PLAIN, 12);
 
         List<TooltipLine> lines = new ArrayList<>();
+        List<TooltipLine> attackLines = new ArrayList<>();
+        List<TooltipLine> defenceLines = new ArrayList<>();
 
         if (stats != null)
         {
-            List<TooltipLine> attack = new ArrayList<>();
+            List<TooltipLine> attack = attackLines;
 
             addBonus(attack, "Stab", stats.getAstab(), bodyFont);
             addBonus(attack, "Slash", stats.getAslash(), bodyFont);
@@ -117,23 +119,13 @@ public class CombatItemStatsOverlay extends Overlay
             addBonus(attack, "Magic", stats.getAmagic(), bodyFont);
             addBonus(attack, "Ranged", stats.getArange(), bodyFont);
 
-            List<TooltipLine> defence = new ArrayList<>();
+            List<TooltipLine> defence = defenceLines;
 
             addBonus(defence, "Stab", stats.getDstab(), bodyFont);
             addBonus(defence, "Slash", stats.getDslash(), bodyFont);
             addBonus(defence, "Crush", stats.getDcrush(), bodyFont);
             addBonus(defence, "Magic", stats.getDmagic(), bodyFont);
             addBonus(defence, "Ranged", stats.getDrange(), bodyFont);
-
-            if (!attack.isEmpty())
-            {
-                addSection(lines, "ATTACK BONUSES", attack, headingFont);
-            }
-
-            if (!defence.isEmpty())
-            {
-                addSection(lines, "DEFENCE BONUSES", defence, headingFont);
-            }
 
             List<TooltipLine> other = new ArrayList<>();
 
@@ -258,7 +250,7 @@ public class CombatItemStatsOverlay extends Overlay
             }
         }
 
-        if (lines.isEmpty())
+        if (lines.isEmpty() && attackLines.isEmpty() && defenceLines.isEmpty())
         {
             return null;
         }
@@ -310,22 +302,44 @@ public class CombatItemStatsOverlay extends Overlay
                 contentHeight += LINE_HEIGHT;
             }
 
+            boolean hasAttack = !attackLines.isEmpty();
+            boolean hasDefence = !defenceLines.isEmpty();
+
+            int combatHeight = 0;
+
+            if (hasAttack || hasDefence)
+            {
+                int combatRows = Math.max(attackLines.size(), defenceLines.size());
+
+                combatHeight += SECTION_GAP + 4;
+                combatHeight += LINE_HEIGHT * (combatRows + 1);
+            }
+
             int panelHeight = HEADER_HEIGHT
                     + CONTENT_TOP_GAP
                     + PADDING
+                    + combatHeight
                     + contentHeight
                     + PADDING;
 
+            double tooltipScale = config.tooltipSize() / 100.0;
+
+            int scaledPanelWidth = (int) Math.ceil(PANEL_WIDTH * tooltipScale);
+            int scaledPanelHeight = (int) Math.ceil(panelHeight * tooltipScale);
+
             int x;
-            int y = mouse.getY() + 16;
+            int y = mouse.getY() + (int) Math.ceil(16 * tooltipScale);
+
+            int scaledOffset = (int) Math.ceil(12 * tooltipScale);
+            int mouseOffset = (int) Math.ceil(16 * tooltipScale);
 
             if (detector.isHoveringCollectionLogItem())
             {
-                x = mouse.getX() - PANEL_WIDTH - 16;
+                x = mouse.getX() - scaledPanelWidth - mouseOffset;
             }
             else
             {
-                x = mouse.getX() + 16;
+                x = mouse.getX() + mouseOffset;
             }
 
             if (client.getCanvas() != null)
@@ -333,19 +347,25 @@ public class CombatItemStatsOverlay extends Overlay
                 int canvasWidth = client.getCanvas().getWidth();
                 int canvasHeight = client.getCanvas().getHeight();
 
-                if (x + PANEL_WIDTH > canvasWidth)
+                if (x + scaledPanelWidth > canvasWidth)
                 {
-                    x = mouse.getX() - PANEL_WIDTH - 12;
+                    x = mouse.getX() - scaledPanelWidth - scaledOffset;
                 }
 
-                if (y + panelHeight > canvasHeight)
+                if (y + scaledPanelHeight > canvasHeight)
                 {
-                    y = mouse.getY() - panelHeight - 12;
+                    y = mouse.getY() - scaledPanelHeight - scaledOffset;
                 }
 
-                x = Math.max(0, Math.min(x, canvasWidth - PANEL_WIDTH));
-                y = Math.max(0, Math.min(y, canvasHeight - panelHeight));
+                x = Math.max(0, Math.min(x, canvasWidth - scaledPanelWidth));
+                y = Math.max(0, Math.min(y, canvasHeight - scaledPanelHeight));
             }
+
+            g.translate(
+                    x * (1.0 - tooltipScale),
+                    y * (1.0 - tooltipScale)
+            );
+            g.scale(tooltipScale, tooltipScale);
 
             // Main background
             g.setColor(BACKGROUND);
@@ -383,7 +403,110 @@ public class CombatItemStatsOverlay extends Overlay
             );
 
             int textY = y + HEADER_HEIGHT + CONTENT_TOP_GAP + PADDING + 12;
-            boolean firstSection = true;
+
+            boolean hasCombat = hasAttack || hasDefence;
+            boolean firstSection = !hasCombat;
+
+// Draw Attack and Defence side by side when both have bonuses.
+            if (hasCombat)
+            {
+                textY += SECTION_GAP;
+
+                int combatRows = Math.max(attackLines.size(), defenceLines.size());
+
+                g.setFont(headingFont);
+                g.setColor(GOLD);
+
+                int leftX = x + PADDING;
+                int rightX = x + PANEL_WIDTH - PADDING;
+                int middleX = x + PANEL_WIDTH / 2;
+
+                FontMetrics headingMetrics = g.getFontMetrics();
+
+                if (hasAttack && hasDefence)
+                {
+                    int leftCenter = (leftX + middleX) / 2;
+                    int rightCenter = (middleX + rightX) / 2;
+
+                    String attackTitle = "ATTACK BONUSES";
+                    String defenceTitle = "DEFENCE BONUSES";
+
+                    g.drawString(
+                            attackTitle,
+                            leftCenter - headingMetrics.stringWidth(attackTitle) / 2,
+                            textY
+                    );
+
+                    g.drawString(
+                            defenceTitle,
+                            rightCenter - headingMetrics.stringWidth(defenceTitle) / 2,
+                            textY
+                    );
+                }
+                else
+                {
+                    String title = hasAttack ? "ATTACK BONUSES" : "DEFENCE BONUSES";
+                    g.drawString(title, leftX, textY);
+                }
+
+                textY += LINE_HEIGHT;
+
+                g.setColor(DIVIDER);
+                g.setStroke(new BasicStroke(1));
+
+                if (hasAttack && hasDefence)
+                {
+                    g.drawLine(leftX, textY - 10, middleX - 8, textY - 10);
+                    g.drawLine(middleX + 8, textY - 10, rightX, textY - 10);
+                }
+                else
+                {
+                    g.drawLine(leftX, textY - 10, rightX, textY - 10);
+                }
+
+                textY += 3;
+
+                for (int i = 0; i < combatRows; i++)
+                {
+                    if (hasAttack && i < attackLines.size())
+                    {
+                        TooltipLine line = attackLines.get(i);
+                        g.setFont(line.font);
+                        g.setColor(line.color);
+
+                        g.drawString(line.text, leftX, textY);
+
+                        FontMetrics metrics = g.getFontMetrics();
+                        int valueWidth = metrics.stringWidth(line.value);
+
+                        int valueX = hasDefence
+                                ? middleX - 8 - valueWidth
+                                : rightX - valueWidth;
+
+                        g.drawString(line.value, valueX, textY);
+                    }
+
+                    if (hasDefence && i < defenceLines.size())
+                    {
+                        TooltipLine line = defenceLines.get(i);
+                        g.setFont(line.font);
+                        g.setColor(line.color);
+
+                        int columnX = hasAttack ? middleX + 8 : leftX;
+
+                        g.drawString(line.text, columnX, textY);
+
+                        FontMetrics metrics = g.getFontMetrics();
+                        int valueWidth = metrics.stringWidth(line.value);
+
+                        g.drawString(line.value, rightX - valueWidth, textY);
+                    }
+
+                    textY += LINE_HEIGHT;
+                }
+
+                firstSection = false;
+            }
 
             for (TooltipLine line : wrappedLines)
             {

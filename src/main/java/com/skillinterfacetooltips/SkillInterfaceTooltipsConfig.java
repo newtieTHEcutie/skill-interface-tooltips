@@ -4,6 +4,7 @@ package com.skillinterfacetooltips;
 import net.runelite.client.config.Config;
 import net.runelite.client.config.ConfigGroup;
 import net.runelite.client.config.ConfigItem;
+import net.runelite.client.config.Range;
 
 @ConfigGroup("skillinterfacetooltips")
 public interface SkillInterfaceTooltipsConfig extends Config
@@ -58,5 +59,21 @@ public interface SkillInterfaceTooltipsConfig extends Config
     {
         return AttackSpeedDisplayMode.BOTH;
     }
+
+    @Range(
+            min = 50,
+            max = 150
+    )
+    @ConfigItem(
+            keyName = "tooltipSize",
+            name = "Tooltip Size",
+            description = "Adjust the size of the item information tooltip (50%–150%).",
+            position = 5
+    )
+    default int tooltipSize()
+    {
+        return 100;
+    }
+
 
 }

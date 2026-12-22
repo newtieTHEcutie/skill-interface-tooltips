@@ -47,6 +47,7 @@ public class SkillInterfaceTooltipsPlugin extends Plugin
 		eventBus.register(hoverDetector);
 		overlayManager.add(statsOverlay);
 		clientThread.invokeLater(() -> negativeItemWeightDatabase.initialize());
+
 		log.info("Skill Interface Tooltips started!");
 	}
 
@@ -55,6 +56,7 @@ public class SkillInterfaceTooltipsPlugin extends Plugin
 	{
 		eventBus.unregister(hoverDetector);
 		overlayManager.remove(statsOverlay);
+
 		log.info("Skill Interface Tooltips stopped!");
 	}
 

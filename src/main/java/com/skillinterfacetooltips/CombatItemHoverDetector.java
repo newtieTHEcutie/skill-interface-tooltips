@@ -49,6 +49,24 @@ public class CombatItemHoverDetector
         return hoveringCollectionLogItem;
     }
 
+    public Rectangle getSkillGuideBounds()
+    {
+        Widget widget = client.getWidget(SKILL_ITEM_WIDGET_ID);
+
+        return widget != null && !widget.isHidden()
+                ? widget.getBounds()
+                : null;
+    }
+
+    public Rectangle getCollectionLogBounds()
+    {
+        Widget widget = client.getWidget(InterfaceID.Collection.ITEMS_CONTENTS);
+
+        return widget != null && !widget.isHidden()
+                ? widget.getBounds()
+                : null;
+    }
+
     public int getCurrentItemId()
     {
         return currentItemId;
