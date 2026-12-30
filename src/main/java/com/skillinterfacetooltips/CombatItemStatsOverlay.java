@@ -131,6 +131,26 @@ public class CombatItemStatsOverlay extends Overlay
 
             addBonus(other, "Strength", stats.getStr(), bodyFont);
             addBonus(other, "Prayer", stats.getPrayer(), bodyFont);
+
+            if (stats.getRstr() != 0)
+            {
+                addBonus(other, "Ranged Strength", stats.getRstr(), bodyFont);
+            }
+
+            if (stats.getMdmg() != 0)
+            {
+                float magicDamage = stats.getMdmg();
+
+                other.add(new TooltipLine(
+                        "Magic Damage",
+                        String.format(java.util.Locale.ROOT, "%+.0f%%", magicDamage),
+                        magicDamage > 0 ? POSITIVE : NEGATIVE,
+                        bodyFont,
+                        false,
+                        false
+                ));
+            }
+
             int itemId = detector.getCurrentItemId();
 
             if (itemId > 0)
